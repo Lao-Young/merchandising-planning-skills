@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0",
+  "description": "Pluggable user source registry template. Add any free, paid, or local research sources you use; delete entries you do not have.",
+  "sources": [
+    {
+      "source_id": "SRC_TREND_DECK",
+      "name": "Seasonal Trend Forecast Deck (e.g., WGSN / Edited / NotebookLM pack)",
+      "type": "forecast_deck",
+      "tier": "T2",
+      "channel_lead_lag": "leading_6_12m",
+      "freshness_ttl_days": 180,
+      "access_mode": "local_file_or_notebooklm",
+      "captured_date": "YYYY-MM-DD",
+      "notes": "Curated silhouette, fabric, and color forecast"
+    },
+    {
+      "source_id": "SRC_GOOGLE_TRENDS",
+      "name": "Google Trends 3-Year US Search Curve",
+      "type": "search_trend",
+      "tier": "T1",
+      "channel_lead_lag": "coincident",
+      "freshness_ttl_days": 60,
+      "access_mode": "csv_export_or_web",
+      "captured_date": "YYYY-MM-DD",
+      "notes": "Validates seasonality timing (M2) and multi-year trajectory"
+    },
+    {
+      "source_id": "SRC_MARKETPLACE_PANEL",
+      "name": "Marketplace Price & BSR Panel (e.g., Helium 10 / Jungle Scout / Public Best Sellers)",
+      "type": "marketplace_sales",
+      "tier": "T1",
+      "channel_lead_lag": "lagging_mass_market",
+      "freshness_ttl_days": 60,
+      "access_mode": "csv_export_or_api",
+      "captured_date": "YYYY-MM-DD",
+      "notes": "Competitor price-tier ladders (M3) and mass-market validation"
+    },
+    {
+      "source_id": "SRC_SOCIAL_VELOCITY",
+      "name": "Social Trend & Creator Velocity (TikTok Creative Center / Pinterest Trends)",
+      "type": "social_velocity",
+      "tier": "T3",
+      "channel_lead_lag": "leading_6_12m",
+      "freshness_ttl_days": 30,
+      "access_mode": "web_or_scrape",
+      "captured_date": "YYYY-MM-DD",
+      "notes": "Early-adopter direction only; never sizes marketplace revenue alone"
+    },
+    {
+      "source_id": "SRC_VOC_REVIEWS",
+      "name": "Customer Review & Community Mining (Reddit / YouTube / Marketplace 1-3 star reviews)",
+      "type": "voc_reviews",
+      "tier": "T3",
+      "channel_lead_lag": "coincident",
+      "freshness_ttl_days": 60,
+      "access_mode": "csv_export_or_scrape",
+      "captured_date": "YYYY-MM-DD",
+      "notes": "Separate product design defects from shipping/fulfillment complaints"
+    }
+  ]
+}

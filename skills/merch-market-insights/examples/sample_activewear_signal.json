@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0",
+  "brief_name": "Acme Activewear - 2027 H1 Market Signal Brief (Synthetic Example)",
+  "as_of_date": "2026-11-30",
+  "target_season": "2027 H1",
+  "geography": "US",
+  "sources": [
+    {
+      "source_id": "SRC_GOOGLE_TRENDS",
+      "name": "Google Trends US 3-Year Activewear Queries",
+      "type": "search_trend",
+      "tier": "T1",
+      "channel_lead_lag": "coincident",
+      "freshness_ttl_days": 60,
+      "captured_date": "2026-11-15"
+    },
+    {
+      "source_id": "SRC_AMZ_PANEL",
+      "name": "Public Amazon Activewear Price & BSR Snapshot",
+      "type": "marketplace_sales",
+      "tier": "T1",
+      "channel_lead_lag": "lagging_mass_market",
+      "freshness_ttl_days": 60,
+      "captured_date": "2026-11-20"
+    },
+    {
+      "source_id": "SRC_FORECAST_2027",
+      "name": "2027 Activewear Silhouette & Fabric Forecast Deck",
+      "type": "forecast_deck",
+      "tier": "T2",
+      "channel_lead_lag": "leading_6_12m",
+      "freshness_ttl_days": 180,
+      "captured_date": "2026-09-10"
+    },
+    {
+      "source_id": "SRC_TIKTOK_CREATIVE",
+      "name": "TikTok Creative Center & Multi-Creator Fitness Hashtags",
+      "type": "social_velocity",
+      "tier": "T3",
+      "channel_lead_lag": "leading_6_12m",
+      "freshness_ttl_days": 30,
+      "captured_date": "2026-11-22"
+    },
+    {
+      "source_id": "SRC_VOC_REVIEWS",
+      "name": "Public Marketplace 1-3 Star Review & Reddit Fit Mining",
+      "type": "voc_reviews",
+      "tier": "T3",
+      "channel_lead_lag": "coincident",
+      "freshness_ttl_days": 60,
+      "captured_date": "2026-11-18"
+    }
+  ],
+  "trend_themes": [
+    {
+      "theme_id": "TREND-01",
+      "theme_name": "Short-inseam (25-26 in) wide-leg commuter athleisure pant",
+      "lifecycle": "RISING",
+      "social_direction": "RISING",
+      "marketplace_direction": "RISING",
+      "conflict_status": "ALIGNED_GROWTH",
+      "recommended_action": "INVEST",
+      "source_ids": ["SRC_GOOGLE_TRENDS", "SRC_AMZ_PANEL", "SRC_FORECAST_2027"]
+    },
+    {
+      "theme_id": "TREND-02",
+      "theme_name": "Asymmetric cutout ballet-core studio wrap top",
+      "lifecycle": "EMERGING",
+      "social_direction": "RISING",
+      "marketplace_direction": "FLAT",
+      "conflict_status": "CHANNEL_LAG_OR_HYPE",
+      "recommended_action": "TEST_CAPSULE",
+      "source_ids": ["SRC_TIKTOK_CREATIVE", "SRC_AMZ_PANEL"]
+    },
+    {
+      "theme_id": "TREND-03",
+      "theme_name": "Heavy contrast-mesh compression legging",
+      "lifecycle": "DECLINING",
+      "social_direction": "DECLINING",
+      "marketplace_direction": "DECLINING",
+      "conflict_status": "MATURE_OR_FADING",
+      "recommended_action": "EXIT",
+      "source_ids": ["SRC_GOOGLE_TRENDS", "SRC_AMZ_PANEL", "SRC_FORECAST_2027"]
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "CLM-01",
+      "module": "M3",
+      "statement": "US mass-marketplace core sports bra MSRP clusters at $28-$36; positioning shared new bras above $42 requires proven fabric differentiation.",
+      "label": "DATA-BACKED",
+      "source_ids": ["SRC_AMZ_PANEL", "SRC_FORECAST_2027"],
+      "counter_evidence": "Checked premium DTC brands priced at $58-$68; confirmed mass-marketplace conversion drops sharply above $40 without brand equity.",
+      "proposed_lift_usd": 0,
+      "empirical_sample_n": 0,
+      "named_comparable": ""
+    },
+    {
+      "claim_id": "CLM-02",
+      "module": "M4",
+      "statement": "Squat-proof light-color leggings and non-rolling waistbands represent the top recurring product defect complaint in 1-3 star reviews (logistics complaints excluded).",
+      "label": "INFERRED",
+      "source_ids": ["SRC_VOC_REVIEWS", "SRC_AMZ_PANEL"],
+      "counter_evidence": "Excluded delivery and wrong-size-shipped reviews (~24% of raw 1-3 star sample) before ranking fabric opacity.",
+      "proposed_lift_usd": 120000,
+      "empirical_sample_n": 42,
+      "named_comparable": ""
+    }
+  ],
+  "rebuild_candidates": [
+    {
+      "spu": "ACME-LEG-OLD01",
+      "gate1_internal_root_cause_pass": true,
+      "gate2_m1_trend_pass": false,
+      "gate2_source_ids": ["SRC_GOOGLE_TRENDS", "SRC_FORECAST_2027"],
+      "gate3_no_sister_cannibalization_pass": false,
+      "verdict": "HARVEST_TO_NET_NEW",
+      "rationale": "Heavy contrast-mesh aesthetic is DECLINING (TREND-03) and cannibalized by clean-seam buttery leggings; harvest fabric compression into a net-new clean-seam slot instead of rebuilding."
+    },
+    {
+      "spu": "ACME-BRA-CORE04",
+      "gate1_internal_root_cause_pass": true,
+      "gate2_m1_trend_pass": true,
+      "gate2_source_ids": ["SRC_GOOGLE_TRENDS", "SRC_FORECAST_2027"],
+      "gate3_no_sister_cannibalization_pass": true,
+      "verdict": "REBUILD",
+      "rationale": "Decline traced to 11-week M/L stockout; cross-back silhouette remains RISING with zero sister cannibalization."
+    }
+  ]
+}

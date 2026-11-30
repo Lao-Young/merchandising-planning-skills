@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import copy
 import csv
 import importlib.util
 import json
@@ -13,6 +14,7 @@ from decimal import Decimal
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
+MI_SCRIPT = REPO_ROOT / "skills/merch-market-insights/scripts/audit_market_brief.py"
 TD_SCRIPT = REPO_ROOT / "skills/merch-topdown-plan/scripts/forward_cover_receipts.py"
 TAX_SCRIPT = REPO_ROOT / "skills/merch-bottomup-plan/scripts/classify_taxonomy.py"
 BU_SCRIPT = REPO_ROOT / "skills/merch-bottomup-plan/scripts/verify_bu_math.py"
@@ -24,6 +26,51 @@ def _load_module(name: str, path: Path):
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
     return mod
+
+
+class TestMarketInsightsAuditor(unittest.TestCase):
+    def setUp(self) -> None:
+        self.mod = _load_module("audit_market_brief", MI_SCRIPT)
+        self.case_path = REPO_ROOT / "skills/merch-market-insights/examples/sample_activewear_signal.json"
+        self.brief = json.loads(self.case_path.read_text(encoding="utf-8"))
+
+    def test_valid_sample_brief_passes_with_conflict_tracked(self) -> None:
+        res = self.mod.audit_market_brief(self.brief)
+        self.assertEqual(res["status"], "PASS", res["issues"])
+        self.assertEqual(res["stale_sources"], [])
+        self.assertEqual(len(res["detected_conflicts"]), 1)
+        self.assertEqual(res["detected_conflicts"][0]["theme_id"], "TREND-02")
+
+    def test_catches_stale_source_and_rebuild_violations(self) -> None:
+        bad = copy.deepcopy(self.brief)
+        # Age forecast deck beyond 180d TTL and approve REBUILD on failed gates
+        bad["sources"][2]["captured_date"] = "2026-01-01"
+        bad["rebuild_candidates"][0]["verdict"] = "REBUILD"
+        bad["rebuild_candidates"][1]["gate2_source_ids"] = ["SRC_FORECAST_2027"]
+        # Unflagged Social=RISING vs Marketplace=FLAT conflict
+        bad["trend_themes"][1]["conflict_status"] = "ALIGNED_GROWTH"
+        # Ungrounded >$50K lift
+        bad["claims"][1]["empirical_sample_n"] = 5
+        bad["claims"][1]["named_comparable"] = ""
+
+        res = self.mod.audit_market_brief(bad)
+        self.assertEqual(res["status"], "FAIL")
+        self.assertIn("SRC_FORECAST_2027", res["stale_sources"])
+        codes = {i["code"] for i in res["issues"]}
+        self.assertIn("REBUILD_GATE_VIOLATION", codes)
+        self.assertIn("REBUILD_STALE_TREND_SOURCE", codes)
+        self.assertIn("UNFLAGGED_CHANNEL_LAG", codes)
+        self.assertIn("UNGROUNDED_LIFT", codes)
+
+    def test_cli_runs_cleanly(self) -> None:
+        r = subprocess.run(
+            [sys.executable, str(MI_SCRIPT), "--input", str(self.case_path)],
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+        )
+        self.assertEqual(r.returncode, 0, r.stderr)
+        self.assertIn("AUDIT STATUS: PASS", r.stdout)
 
 
 class TestTopDownForwardCover(unittest.TestCase):
@@ -127,7 +174,10 @@ class TestRepoHygieneAndContracts(unittest.TestCase):
     def test_skill_frontmatter_and_relative_links(self) -> None:
         skills_dir = REPO_ROOT / "skills"
         skill_dirs = sorted(d for d in skills_dir.iterdir() if d.is_dir())
-        self.assertEqual([d.name for d in skill_dirs], ["merch-bottomup-plan", "merch-topdown-plan"])
+        self.assertEqual(
+            [d.name for d in skill_dirs],
+            ["merch-bottomup-plan", "merch-market-insights", "merch-topdown-plan"],
+        )
 
         for sd in skill_dirs:
             sm = (sd / "SKILL.md").read_text(encoding="utf-8")

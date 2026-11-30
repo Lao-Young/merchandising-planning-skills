@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "brief_name": "<Brand/Category Seasonal Market Signal Brief>",
+  "as_of_date": "YYYY-MM-DD",
+  "target_season": "<Season e.g. 2027 H2>",
+  "geography": "US",
+  "sources": [],
+  "trend_themes": [
+    {
+      "theme_id": "TREND-01",
+      "theme_name": "<Silhouette / fabric / color theme>",
+      "lifecycle": "EMERGING | RISING | PEAK | SATURATING | DECLINING",
+      "social_direction": "RISING | FLAT | DECLINING",
+      "marketplace_direction": "RISING | FLAT | DECLINING",
+      "conflict_status": "ALIGNED_GROWTH | CHANNEL_LAG_OR_HYPE | CONTRADICTED | MATURE_OR_FADING",
+      "recommended_action": "INVEST | TEST_CAPSULE | HARVEST | EXIT",
+      "source_ids": []
+    }
+  ],
+  "claims": [
+    {
+      "claim_id": "CLM-01",
+      "module": "M1 | M2 | M3 | M4 | M5",
+      "statement": "<Concise commercial claim>",
+      "label": "DATA-BACKED | INFERRED | HYPOTHESIS | CONTRADICTED | NO_CLOSE_MATCH | NOT_PROVIDED",
+      "source_ids": [],
+      "counter_evidence": "<What counter-evidence was checked>",
+      "proposed_lift_usd": 0,
+      "empirical_sample_n": 0,
+      "named_comparable": ""
+    }
+  ],
+  "rebuild_candidates": [
+    {
+      "spu": "<Legacy SPU ID>",
+      "gate1_internal_root_cause_pass": false,
+      "gate2_m1_trend_pass": false,
+      "gate2_source_ids": [],
+      "gate3_no_sister_cannibalization_pass": false,
+      "verdict": "REBUILD | CLEAR_REMOVE | HARVEST_TO_NET_NEW",
+      "rationale": "<Per-SPU diagnosis>"
+    }
+  ]
+}
