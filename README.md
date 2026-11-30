@@ -1,5 +1,7 @@
 # Retail Merchandising Planning Skills
 
+**English** | [简体中文](./README.zh-CN.md)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Agent Skills](https://img.shields.io/badge/Agent%20Skills-Claude%20%7C%20Codex%20%7C%20Cursor%20%7C%20Antigravity-emerald)](https://agentskills.io)
 [![Zero Dependencies](https://img.shields.io/badge/Python-3.10%2B%20Stdlib%20Only-green)](./tests/test_skills_suite.py)
