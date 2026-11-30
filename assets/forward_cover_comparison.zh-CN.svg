@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" width="960" height="470" role="img" aria-label="月度期初库销比对比：传统 50/50 到货 vs. 前瞻覆盖到货">
+  <defs>
+    <style>
+      text { font-family: "PingFang SC", "Microsoft YaHei", "Hiragino Sans GB", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Card Background -->
+  <rect width="960" height="470" rx="12" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1"/>
+
+  <!-- Title & Subtitle -->
+  <text x="76" y="32" font-size="17" font-weight="700" fill="#111827">月度期初库销比对比：传统 50/50 到货 vs. 前瞻覆盖到货</text>
+  <text x="76" y="53" font-size="12.5" fill="#6B7280">模拟服饰案例 · 期初库存 $22 万 · 全年采买预算同为 $124 万 · 年末库存同为 $12 万</text>
+
+  <!-- Horizontal Legend Bar (clear of plot area) -->
+  <line x1="76" y1="78" x2="106" y2="78" stroke="#DC2626" stroke-width="2.4" stroke-dasharray="6,4"/>
+  <circle cx="91" cy="78" r="3.6" fill="#DC2626"/>
+  <text x="114" y="82" font-size="12" fill="#374151">传统 50/50 到货（3 个月断货：3月、8月、9月）</text>
+
+  <line x1="452" y1="78" x2="482" y2="78" stroke="#0F766E" stroke-width="3.2"/>
+  <rect x="463.5" y="74.5" width="7" height="7" rx="1" fill="#0F766E"/>
+  <text x="490" y="82" font-size="12" font-weight="600" fill="#111827">前瞻覆盖排期（全年 0 断货 · 最低 1.80x）</text>
+
+  <!-- Danger zone (< 1.0x) -->
+  <rect x="76" y="304.7" width="848" height="109.3" fill="#FEE2E2" opacity="0.55"/>
+
+  <!-- Grid -->
+  <line x1="76" y1="414.0" x2="924" y2="414.0" stroke="#E5E7EB" stroke-width="1"/>
+  <text x="66" y="418.0" text-anchor="end" font-size="12" fill="#4B5563">-1.0x</text>
+  <line x1="76" y1="359.4" x2="924" y2="359.4" stroke="#E5E7EB" stroke-width="1"/>
+  <text x="66" y="363.4" text-anchor="end" font-size="12" fill="#4B5563">0.0x</text>
+  <line x1="76" y1="304.7" x2="924" y2="304.7" stroke="#E5E7EB" stroke-width="1"/>
+  <text x="66" y="308.7" text-anchor="end" font-size="12" fill="#4B5563">1.0x</text>
+  <line x1="76" y1="250.1" x2="924" y2="250.1" stroke="#E5E7EB" stroke-width="1"/>
+  <text x="66" y="254.1" text-anchor="end" font-size="12" fill="#4B5563">2.0x</text>
+  <line x1="76" y1="195.4" x2="924" y2="195.4" stroke="#E5E7EB" stroke-width="1"/>
+  <text x="66" y="199.4" text-anchor="end" font-size="12" fill="#4B5563">3.0x</text>
+  <line x1="76" y1="140.8" x2="924" y2="140.8" stroke="#E5E7EB" stroke-width="1"/>
+  <text x="66" y="144.8" text-anchor="end" font-size="12" fill="#4B5563">4.0x</text>
+
+  <!-- 1.0x Stockout Floor & 1.8x Target Line -->
+  <line x1="76" y1="304.7" x2="924" y2="304.7" stroke="#DC2626" stroke-width="1.4" stroke-dasharray="4,4"/>
+  <text x="918" y="298.7" text-anchor="end" font-size="11.5" font-weight="700" fill="#B91C1C">1.0x 断货警戒线</text>
+  <line x1="76" y1="261.0" x2="924" y2="261.0" stroke="#059669" stroke-width="1.1" stroke-dasharray="3,4" opacity="0.7"/>
+
+  <!-- Axes -->
+  <line x1="76" y1="108" x2="76" y2="414.0" stroke="#9CA3AF" stroke-width="1"/>
+  <line x1="76" y1="414.0" x2="924" y2="414.0" stroke="#9CA3AF" stroke-width="1"/>
+  <text x="22" y="261.0" text-anchor="middle" font-size="12.5" font-weight="600" fill="#374151" transform="rotate(-90 22 261.0)">期初库销比 (x)</text>
+  <text x="76.0" y="438" text-anchor="middle" font-size="12" fill="#374151">1月</text>
+  <text x="153.1" y="438" text-anchor="middle" font-size="12" fill="#374151">2月</text>
+  <text x="230.2" y="438" text-anchor="middle" font-size="12" fill="#374151">3月</text>
+  <text x="307.3" y="438" text-anchor="middle" font-size="12" fill="#374151">4月</text>
+  <text x="384.4" y="438" text-anchor="middle" font-size="12" fill="#374151">5月</text>
+  <text x="461.5" y="438" text-anchor="middle" font-size="12" fill="#374151">6月</text>
+  <text x="538.5" y="438" text-anchor="middle" font-size="12" fill="#374151">7月</text>
+  <text x="615.6" y="438" text-anchor="middle" font-size="12" fill="#374151">8月</text>
+  <text x="692.7" y="438" text-anchor="middle" font-size="12" fill="#374151">9月</text>
+  <text x="769.8" y="438" text-anchor="middle" font-size="12" fill="#374151">10月</text>
+  <text x="846.9" y="438" text-anchor="middle" font-size="12" fill="#374151">11月</text>
+  <text x="924.0" y="438" text-anchor="middle" font-size="12" fill="#374151">12月</text>
+
+  <!-- Series Lines -->
+  <polyline fill="none" stroke="#DC2626" stroke-width="2.4" stroke-dasharray="7,5" points="76.0,217.9 153.1,279.2 230.2,338.9 307.3,129.0 384.4,201.8 461.5,248.9 538.5,282.4 615.6,336.4 692.7,388.0 769.8,130.8 846.9,206.4 924.0,242.3"/>
+  <polyline fill="none" stroke="#0F766E" stroke-width="3.2" points="76.0,217.9 153.1,261.0 230.2,261.0 307.3,261.0 384.4,261.0 461.5,261.0 538.5,261.0 615.6,261.0 692.7,261.0 769.8,261.0 846.9,261.0 924.0,261.0"/>
+
+  <!-- Data Points -->
+  <circle cx="76.0" cy="217.9" r="4.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.5"/>
+  <circle cx="153.1" cy="279.2" r="4.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.5"/>
+  <circle cx="230.2" cy="338.9" r="4.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.5"/>
+  <circle cx="307.3" cy="129.0" r="4.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.5"/>
+  <circle cx="384.4" cy="201.8" r="4.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.5"/>
+  <circle cx="461.5" cy="248.9" r="4.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.5"/>
+  <circle cx="538.5" cy="282.4" r="4.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.5"/>
+  <circle cx="615.6" cy="336.4" r="4.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.5"/>
+  <circle cx="692.7" cy="388.0" r="4.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.5"/>
+  <circle cx="769.8" cy="130.8" r="4.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.5"/>
+  <circle cx="846.9" cy="206.4" r="4.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.5"/>
+  <circle cx="924.0" cy="242.3" r="4.5" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.5"/>
+  <rect x="71.8" y="213.7" width="8.4" height="8.4" rx="1.5" fill="#0F766E" stroke="#FFFFFF" stroke-width="1.5"/>
+  <rect x="148.9" y="256.8" width="8.4" height="8.4" rx="1.5" fill="#0F766E" stroke="#FFFFFF" stroke-width="1.5"/>
+  <rect x="226.0" y="256.8" width="8.4" height="8.4" rx="1.5" fill="#0F766E" stroke="#FFFFFF" stroke-width="1.5"/>
+  <rect x="303.1" y="256.8" width="8.4" height="8.4" rx="1.5" fill="#0F766E" stroke="#FFFFFF" stroke-width="1.5"/>
+  <rect x="380.2" y="256.8" width="8.4" height="8.4" rx="1.5" fill="#0F766E" stroke="#FFFFFF" stroke-width="1.5"/>
+  <rect x="457.3" y="256.8" width="8.4" height="8.4" rx="1.5" fill="#0F766E" stroke="#FFFFFF" stroke-width="1.5"/>
+  <rect x="534.3" y="256.8" width="8.4" height="8.4" rx="1.5" fill="#0F766E" stroke="#FFFFFF" stroke-width="1.5"/>
+  <rect x="611.4" y="256.8" width="8.4" height="8.4" rx="1.5" fill="#0F766E" stroke="#FFFFFF" stroke-width="1.5"/>
+  <rect x="688.5" y="256.8" width="8.4" height="8.4" rx="1.5" fill="#0F766E" stroke="#FFFFFF" stroke-width="1.5"/>
+  <rect x="765.6" y="256.8" width="8.4" height="8.4" rx="1.5" fill="#0F766E" stroke="#FFFFFF" stroke-width="1.5"/>
+  <rect x="842.7" y="256.8" width="8.4" height="8.4" rx="1.5" fill="#0F766E" stroke="#FFFFFF" stroke-width="1.5"/>
+  <rect x="919.8" y="256.8" width="8.4" height="8.4" rx="1.5" fill="#0F766E" stroke="#FFFFFF" stroke-width="1.5"/>
+
+  <!-- Stockout Dip Labels -->
+  <text x="230.2" y="360.9" text-anchor="middle" font-size="11.5" font-weight="700" fill="#B91C1C">0.37x</text>
+  <text x="601.6" y="356.4" text-anchor="middle" font-size="11.5" font-weight="700" fill="#B91C1C">0.42x</text>
+  <text x="704.7" y="410.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#B91C1C">-0.52x</text>
+
+  <!-- Steady Cover Callout -->
+  <rect x="423.5" y="149.0" width="230" height="44" rx="8" fill="#ECFDF5" stroke="#10B981" stroke-width="1.2"/>
+  <text x="538.5" y="167.0" text-anchor="middle" font-size="12" font-weight="700" fill="#065F46">全年稳在 1.80x 安全水位</text>
+  <text x="538.5" y="184.0" text-anchor="middle" font-size="11" fill="#047857">0 次断货 · 采买预算一分不变</text>
+  <line x1="538.5" y1="193.0" x2="538.5" y2="253.0" stroke="#0F766E" stroke-width="1.4"/>
+</svg>

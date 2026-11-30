@@ -55,7 +55,7 @@ flowchart LR
 
 ## 实际效果对比
 
-![月度库销比对比：传统 50/50 到货 vs. 前瞻覆盖到货](./assets/forward_cover_comparison.svg)
+![月度库销比对比：传统 50/50 到货 vs. 前瞻覆盖到货](./assets/forward_cover_comparison.zh-CN.svg)
 
 <details>
 <summary><b>案例 1：同样预算下，为什么换一种到货排法就能消除年中断货？</b></summary>
