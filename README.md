@@ -55,6 +55,8 @@ Most AI planning attempts fail in the same five ways. These skills put simple bu
 
 ## Worked Examples
 
+![Monthly Stock Cover: Static 50/50 Receipts vs. Forward-Cover Schedule](./assets/forward_cover_comparison.svg)
+
 <details>
 <summary><b>Example 1: Fixing mid-year stockouts inside the exact same annual budget</b></summary>
 
@@ -86,7 +88,13 @@ The included market brief checker ([`audit_market_brief.py`](./skills/merch-mark
 ## Getting Started
 
 ### 1. Add the Skills to Your AI Assistant
-Copy any or all of the skill folders into your assistant's skills directory (works with Claude Code, Codex, Cursor, Antigravity, and other Agent Skills tools):
+Install in one command (works with Claude Code, Codex, Cursor, Antigravity, and other Agent Skills tools):
+
+```bash
+npx skills add Lao-Young/merchandising-planning-skills
+```
+
+Or copy the skill folders manually into your workspace:
 
 ```bash
 git clone https://github.com/Lao-Young/merchandising-planning-skills.git

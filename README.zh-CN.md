@@ -55,6 +55,8 @@ flowchart LR
 
 ## 实际效果对比
 
+![月度库销比对比：传统 50/50 到货 vs. 前瞻覆盖到货](./assets/forward_cover_comparison.svg)
+
 <details>
 <summary><b>案例 1：同样预算下，为什么换一种到货排法就能消除年中断货？</b></summary>
 
@@ -85,7 +87,13 @@ flowchart LR
 ## 如何开始使用
 
 ### 1. 装进你的 AI 助手
-把需要的技能文件夹复制到你正在用的 AI 工具技能目录（支持 Claude Code、Codex、Cursor、Antigravity 等）：
+一行命令直接安装（支持 Claude Code、Codex、Cursor、Antigravity 等）：
+
+```bash
+npx skills add Lao-Young/merchandising-planning-skills
+```
+
+也可以手动克隆并复制需要的技能文件夹到你的工作目录：
 
 ```bash
 git clone https://github.com/Lao-Young/merchandising-planning-skills.git
