@@ -1,0 +1,20 @@
+col,visibility,header_en,header_zh,input_mode,formula_or_rule
+A,Visible,Role / Cohort,角色,Locked,NEW / Continuing / Planned Clearance; drives launch gate & summary SUMIFS
+B,Visible,Category,品类,Locked,Mapped from product master via precedence (one-piece -> shorts -> pants); zero blind Other defaults
+C,Visible,SPU / New Slot,SPU / 新品位置,Locked,Real SPU code or named new-style planning slot
+D,Visible,Product Name,商品名称,Locked,Clean merchant wording only; zero developer tokens
+E,Visible,Launch Batch,上市批次,Locked,YYMM launch batch or continuing/clearance status
+F,Visible,Quarter Plan ($),季度合计($),Formula,=SUM(P{r}:R{r})
+G,Visible,Prior-Year / Reference ($),参考基线($),Locked,Historical same-quarter reference or category context
+H,Visible,Quarter Budget Cap ($),季度目标输入($),Editable (Yellow),Merchant quarter-level budget input supporting '余' auto-remainder
+I,Visible,Month 1 Input ($),首月输入($),Editable (Yellow),Numeric $, blank, or '余' (auto-fill remainder of H)
+J,Visible,Month 2 Input ($),次月输入($),Editable (Yellow),Numeric $, blank, or '余' (auto-fill remainder of H)
+K,Visible,Month 3 Input ($),末月输入($),Editable (Yellow),Numeric $, blank, or '余' (auto-fill remainder of H)
+L,Visible,Validation Flag,校验状态,Formula,Flags COUNTIF(I:K,'余')>1 or pre-launch entry errors
+M,Visible,Merchant Notes,备注 / 调整理由,Editable (Yellow),Strictly blank ('') at generation on ALL NEW & continuing rows
+N,Visible,Available Stock (Units),可用库存(件),Locked,Regional physical available stock snapshot
+O,Visible,Reference Net ASP ($),参考净价($),Locked,Verified historical realized net selling price (rev / qty)
+P,Hidden,Effective M1 ($),有效首月($),Formula,Pre-launch gated effective value for Month 1 (feeds F and summary SUMIFS)
+Q,Hidden,Effective M2 ($),有效次月($),Formula,Pre-launch gated effective value for Month 2 (feeds F and summary SUMIFS)
+R,Hidden,Effective M3 ($),有效末月($),Formula,Pre-launch gated effective value for Month 3 (feeds F and summary SUMIFS)
+S,Hidden,System Provenance Tag,系统来源标签,Locked,Internal baseline tier, reallocation source, or conditional flag (never visible)

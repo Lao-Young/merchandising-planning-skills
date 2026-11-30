@@ -1,0 +1,67 @@
+{
+  "case_name": "Acme Activewear - Bottom-Up Reallocation & Governance Demo (Synthetic)",
+  "clearance_items": [
+    {
+      "spu": "ACME-CLR-01",
+      "avail_units": 333,
+      "clear_net_price_usd": "17.77",
+      "planned_clearance_usd": "5325.66"
+    },
+    {
+      "spu": "ACME-CLR-02",
+      "avail_units": 120,
+      "clear_net_price_usd": "24.50",
+      "planned_clearance_usd": "2646.00"
+    }
+  ],
+  "yu_scenarios": [
+    {
+      "label": "NEW launching M02 with accidental M01 input blocked from M03 '余'",
+      "role": "NEW",
+      "launch_ym": 202702,
+      "quarter_months": [202701, 202702, 202703],
+      "quarter_cap": 10000.0,
+      "month_inputs": [2500.0, 4000.0, "余"]
+    },
+    {
+      "label": "Duplicate '余' triggers explicit ERR",
+      "role": "CONT",
+      "launch_ym": 202601,
+      "quarter_months": [202701, 202702, 202703],
+      "quarter_cap": 10000.0,
+      "month_inputs": [2000.0, "余", "余"]
+    }
+  ],
+  "map_checks": [
+    {
+      "spu": "ACME-CORE-01",
+      "channel": "Amazon",
+      "dtc_net_price": 45.0,
+      "channel_net_price": 38.5
+    },
+    {
+      "spu": "ACME-CORE-01",
+      "channel": "Social Commerce",
+      "dtc_net_price": 45.0,
+      "channel_net_price": 27.0
+    }
+  ],
+  "transfer_candidates": [
+    {
+      "spu": "ACME-CORE-02",
+      "source_avail_units": 600,
+      "source_stock_cost_usd": 4800.0,
+      "source_months_of_cover": 8.0,
+      "target_is_active_continuing": true,
+      "target_ytd_revenue_usd": 18500.0
+    },
+    {
+      "spu": "ACME-SLOW-09",
+      "source_avail_units": 150,
+      "source_stock_cost_usd": 900.0,
+      "source_months_of_cover": 7.5,
+      "target_is_active_continuing": true,
+      "target_ytd_revenue_usd": 9000.0
+    }
+  ]
+}

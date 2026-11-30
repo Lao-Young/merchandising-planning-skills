@@ -1,0 +1,35 @@
+{
+  "case_name": "Acme Activewear - Continuing Cohort (Synthetic Example)",
+  "note": "100% synthetic example illustrating how a static 50/50 semi-annual arrival schedule causes mid-year <1.0x BOM stockout troughs while Oracle MFP Forward-Cover (T=1.8x) eliminates stockouts inside the exact same annual OTB cap.",
+  "opening_stock": 220000.0,
+  "annual_otb_cap": 1240000.0,
+  "forward_cover_floor": 1.8,
+  "monthly_cogs": [
+    85000.0,
+    92000.0,
+    115000.0,
+    130000.0,
+    145000.0,
+    135000.0,
+    98000.0,
+    95000.0,
+    105000.0,
+    110000.0,
+    125000.0,
+    105000.0
+  ],
+  "static_baseline_receipts": [
+    0.0,
+    0.0,
+    620000.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    620000.0,
+    0.0,
+    0.0,
+    0.0
+  ]
+}

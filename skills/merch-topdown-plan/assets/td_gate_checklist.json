@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "skill": "merch-topdown-plan",
+  "milestones": [
+    {
+      "id": "TD-1",
+      "name": "Clean Operating Base",
+      "exit_checks": [
+        "Zero cached Excel formula errors (#REF!, #DIV/0!, #VALUE!, #NAME?, #N/A)",
+        "Legacy template residue removed without breaking formulas"
+      ]
+    },
+    {
+      "id": "TD-2",
+      "name": "Calibrated Annual Top-Down Base",
+      "exit_checks": [
+        "Annual revenue, COGS, GM%, markup, and FX tie exactly to approved plan targets"
+      ]
+    },
+    {
+      "id": "TD-3.1",
+      "name": "Cohort Monthly Split & Annual Stock Bridge",
+      "exit_checks": [
+        "Cohort monthly totals equal quarterly bridge (diff <= 1e-6)",
+        "Zero pre-launch revenue across all NEW cohorts",
+        "Annual G4 stock bridge ties opening + receipts - COGS = closing"
+      ]
+    },
+    {
+      "id": "TD-4",
+      "name": "Seasonal Category Plans & KPI Rollups",
+      "exit_checks": [
+        "Category subtotal integrity verified across all channels",
+        "Legacy placeholder stubs and hardcoded overrides cleared"
+      ]
+    },
+    {
+      "id": "TD-5A",
+      "name": "Role-Differentiated Category Mix & SPU/SKC Depth",
+      "exit_checks": [
+        "Role-mix non-degeneracy PASS (distinct category shares across H1, Q3, Q4, Move, Clear)",
+        "Deduplicated Total SPU/SKC union matches channel identity tables"
+      ]
+    },
+    {
+      "id": "TD-5B",
+      "name": "Price-Band Sheets & Untouched-Tab Parity",
+      "exit_checks": [
+        "Zero stale brand strings across active, navigation, and quarantine tabs",
+        "Zero value, formula, or resolved-XF style diffs on all untouched raw tabs"
+      ]
+    },
+    {
+      "id": "TD-6.1",
+      "name": "Oracle MFP Forward-Cover Monthly Stock-to-Sales",
+      "exit_checks": [
+        "Receipts preserve exact sum == annual OTB cap and exact Dec EOM == closing target",
+        "Zero monthly Stock-to-Sales cells < 1.0x",
+        "Zero '#' display overflows across all interactive selector states (PNG verified)"
+      ]
+    },
+    {
+      "id": "TD-6.2",
+      "name": "Overview Price-Band Parity & Bottom-Up Handoff",
+      "exit_checks": [
+        "Overview price-band sheets use combined-ASP bucketing with zero phantom (SPU<=0 & Rev>0) rows",
+        "Independent cross-provider R4 audit verdict PASS (0 P0 / 0 P1 / 0 P2)",
+        "Non-vacuous spine gates G1-G5 PASS with pinned SHA-256"
+      ]
+    }
+  ]
+}
