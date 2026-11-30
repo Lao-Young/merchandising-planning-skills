@@ -6,7 +6,7 @@
 
 Battle-tested **Agent Skills**, governance contracts, and zero-dependency Python utilities for **end-to-end multi-channel retail & apparel merchandising planning**—from pluggable external **Market & Trend Signal** (`M1` → `M5`), to annual **Top-Down Financial & Oracle MFP Forward-Cover Inventory Modeling** (`TD-1` → `TD-6.2`), to **Bottom-Up SPU Workbooks, Cross-Channel MAP Pricing & Stock Transfer Governance** (`BU-1` → `BU-5`).
 
-Built from real multi-channel e-commerce operations (DTC/Shopify, Amazon FBA, and Social Commerce) to eliminate spreadsheet drift, static-arrival stockouts, ungrounded trend hype, fabricated 100%-fill allocations, and silent Excel COM corruption.
+Built from real multi-channel retail and e-commerce operations (e.g., DTC, marketplaces, social commerce, and wholesale/retail) to eliminate spreadsheet drift, static-arrival stockouts, ungrounded trend hype, fabricated 100%-fill allocations, and silent Excel COM corruption.
 
 ---
 
