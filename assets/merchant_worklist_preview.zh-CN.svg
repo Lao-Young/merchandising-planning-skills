@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 490" width="960" height="490" role="img" aria-label="15列季度买手工作表预览">
+  <defs>
+    <style>
+      text { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    </style>
+  </defs>
+  <rect width="960" height="490" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <path d="M 14 0 H 946 Q 960 0 960 14 V 74 H 0 V 14 Q 0 0 14 0 Z" fill="#0F172A"/>
+  <text x="28" y="34" font-size="16.5" font-weight="700" fill="#FFFFFF">Q1 买手季度工作表 — 精简 15 列填报界面（底层 4 列公式自动护航）</text>
+  <text x="28" y="56" font-size="11.5" fill="#CBD5E1">黄色单元格供买手直接填报 · 上市前自动锁零 · 填“余”自动补齐差额 · 绝不硬凑 100%</text>
+  <rect x="782" y="23" width="152" height="26" rx="13.0" fill="#1E293B"/>
+  <text x="858.0" y="40.1" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FDE047">页签 03 · 15列工作表</text>
+
+  <rect x="28" y="88" width="904" height="30" rx="6" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1"/>
+  <text x="42" y="107" font-size="11.5" font-weight="700" fill="#0F766E">Q1 渠道目标: $610,000   |   已落位: $507,972 (83.3%)   |   新品留白缺口: $102,028   |   预警: 1 条提前填报已拦截</text>
+  <rect x="28" y="128" width="904" height="30" rx="4" fill="#1E293B"/>
+  <text x="69.0" y="147" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">角色</text>
+  <text x="171.0" y="147" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">SPU / 新品位</text>
+  <text x="325.0" y="147" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">商品名称</text>
+  <text x="451.0" y="147" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">上市月</text>
+  <text x="527.0" y="147" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">季度合计</text>
+  <rect x="570" y="155" width="72" height="3" fill="#FACC15"/>
+  <text x="606.0" y="147" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">目标(H)</text>
+  <rect x="642" y="155" width="64" height="3" fill="#FACC15"/>
+  <text x="674.0" y="147" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">1月(I)</text>
+  <rect x="706" y="155" width="64" height="3" fill="#FACC15"/>
+  <text x="738.0" y="147" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">2月(J)</text>
+  <rect x="770" y="155" width="56" height="3" fill="#FACC15"/>
+  <text x="798.0" y="147" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">3月(K)</text>
+  <text x="879.0" y="147" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">校验状态</text>
+  <rect x="28" y="158" width="904" height="34" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.8"/>
+  <rect x="484" y="159" width="86" height="32" fill="#F0FDFA"/>
+  <rect x="570" y="159" width="72" height="32" fill="#FEF9C3" stroke="#EAB308" stroke-width="0.6"/>
+  <rect x="642" y="159" width="64" height="32" fill="#FEF9C3" stroke="#EAB308" stroke-width="0.6"/>
+  <rect x="706" y="159" width="64" height="32" fill="#FEF9C3" stroke="#EAB308" stroke-width="0.6"/>
+  <rect x="770" y="159" width="56" height="32" fill="#FEF9C3" stroke="#EAB308" stroke-width="0.6"/>
+  <text x="35.0" y="179" text-anchor="start" font-size="11" font-weight="400" fill="#0F172A">老款延续</text>
+  <text x="117.0" y="179" text-anchor="start" font-size="11" font-weight="700" fill="#0F172A">ACME-CORE-01</text>
+  <text x="239.0" y="179" text-anchor="start" font-size="11" font-weight="400" fill="#0F172A">高腰塑形七分瑜伽裤</text>
+  <text x="451.0" y="179" text-anchor="middle" font-size="11" font-weight="400" fill="#0F172A">2025-03</text>
+  <text x="563.0" y="179" text-anchor="end" font-size="11" font-weight="700" fill="#0F766E">$96,000</text>
+  <text x="635.0" y="179" text-anchor="end" font-size="11" font-weight="400" fill="#0F172A">$96,000</text>
+  <text x="699.0" y="179" text-anchor="end" font-size="11" font-weight="400" fill="#0F172A">$30,000</text>
+  <text x="763.0" y="179" text-anchor="end" font-size="11" font-weight="400" fill="#0F172A">$32,000</text>
+  <text x="798.0" y="179" text-anchor="middle" font-size="11" font-weight="700" fill="#0F766E">余</text>
+  <rect x="834" y="164" width="90" height="22" rx="11.0" fill="#DCFCE7"/>
+  <text x="879.0" y="178.6" text-anchor="middle" font-size="10" font-weight="700" fill="#166534">正常</text>
+
+  <rect x="28" y="192" width="904" height="34" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.8"/>
+  <rect x="484" y="193" width="86" height="32" fill="#F0FDFA"/>
+  <rect x="570" y="193" width="72" height="32" fill="#FEF9C3" stroke="#EAB308" stroke-width="0.6"/>
+  <rect x="642" y="193" width="64" height="32" fill="#FEF9C3" stroke="#EAB308" stroke-width="0.6"/>
+  <rect x="706" y="193" width="64" height="32" fill="#FEF9C3" stroke="#EAB308" stroke-width="0.6"/>
+  <rect x="770" y="193" width="56" height="32" fill="#FEF9C3" stroke="#EAB308" stroke-width="0.6"/>
+  <text x="35.0" y="213" text-anchor="start" font-size="11" font-weight="400" fill="#0F172A">老款翻单</text>
+  <text x="117.0" y="213" text-anchor="start" font-size="11" font-weight="700" fill="#0F172A">ACME-BRA-CORE04</text>
+  <text x="239.0" y="213" text-anchor="start" font-size="11" font-weight="400" fill="#0F172A">交叉美背运动内衣</text>
+  <text x="451.0" y="213" text-anchor="middle" font-size="11" font-weight="400" fill="#0F172A">2025-09</text>
+  <text x="563.0" y="213" text-anchor="end" font-size="11" font-weight="700" fill="#0F766E">$72,000</text>
+  <text x="635.0" y="213" text-anchor="end" font-size="11" font-weight="400" fill="#0F172A">$72,000</text>
+  <text x="699.0" y="213" text-anchor="end" font-size="11" font-weight="400" fill="#0F172A">$22,000</text>
+  <text x="738.0" y="213" text-anchor="middle" font-size="11" font-weight="700" fill="#0F766E">余</text>
+  <text x="819.0" y="213" text-anchor="end" font-size="11" font-weight="400" fill="#0F172A">$26,000</text>
+  <rect x="834" y="198" width="90" height="22" rx="11.0" fill="#DCFCE7"/>
+  <text x="879.0" y="212.6" text-anchor="middle" font-size="10" font-weight="700" fill="#166534">正常</text>
+
+  <rect x="28" y="226" width="904" height="34" fill="#FFFBEB" stroke="#E2E8F0" stroke-width="0.8"/>
+  <rect x="484" y="227" width="86" height="32" fill="#F0FDFA"/>
+  <rect x="570" y="227" width="72" height="32" fill="#FEF9C3" stroke="#EAB308" stroke-width="0.6"/>
+  <rect x="642" y="227" width="64" height="32" fill="#FEF9C3" stroke="#EAB308" stroke-width="0.6"/>
+  <rect x="706" y="227" width="64" height="32" fill="#FEF9C3" stroke="#EAB308" stroke-width="0.6"/>
+  <rect x="770" y="227" width="56" height="32" fill="#FEF9C3" stroke="#EAB308" stroke-width="0.6"/>
+  <text x="35.0" y="247" text-anchor="start" font-size="11" font-weight="400" fill="#0F172A">新品</text>
+  <text x="117.0" y="247" text-anchor="start" font-size="11" font-weight="700" fill="#0F172A">NEW-27Q1-01</text>
+  <text x="239.0" y="247" text-anchor="start" font-size="11" font-weight="400" fill="#0F172A">短裤长阔腿通勤裤 (25&quot;)</text>
+  <text x="451.0" y="247" text-anchor="middle" font-size="11" font-weight="400" fill="#0F172A">2027-02</text>
+  <text x="563.0" y="247" text-anchor="end" font-size="11" font-weight="700" fill="#0F766E">$36,000</text>
+  <text x="635.0" y="247" text-anchor="end" font-size="11" font-weight="400" fill="#0F172A">$36,000</text>
+  <text x="699.0" y="247" text-anchor="end" font-size="11" font-weight="700" fill="#B45309">$2,500*</text>
+  <text x="763.0" y="247" text-anchor="end" font-size="11" font-weight="400" fill="#0F172A">$16,000</text>
+  <text x="798.0" y="247" text-anchor="middle" font-size="11" font-weight="700" fill="#0F766E">余</text>
+  <rect x="834" y="232" width="90" height="22" rx="11.0" fill="#FEF3C7"/>
+  <text x="879.0" y="246.6" text-anchor="middle" font-size="10" font-weight="700" fill="#92400E">上市前拦截</text>
+
+  <rect x="28" y="260" width="904" height="34" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.8"/>
+  <rect x="484" y="261" width="86" height="32" fill="#F0FDFA"/>
+  <rect x="570" y="261" width="72" height="32" fill="#FEF9C3" stroke="#EAB308" stroke-width="0.6"/>
+  <rect x="642" y="261" width="64" height="32" fill="#FEF9C3" stroke="#EAB308" stroke-width="0.6"/>
+  <rect x="706" y="261" width="64" height="32" fill="#FEF9C3" stroke="#EAB308" stroke-width="0.6"/>
+  <rect x="770" y="261" width="56" height="32" fill="#FEF9C3" stroke="#EAB308" stroke-width="0.6"/>
+  <text x="35.0" y="281" text-anchor="start" font-size="11" font-weight="400" fill="#0F172A">新品测款</text>
+  <text x="117.0" y="281" text-anchor="start" font-size="11" font-weight="700" fill="#0F172A">NEW-27Q1-02</text>
+  <text x="239.0" y="281" text-anchor="start" font-size="11" font-weight="400" fill="#0F172A">芭蕾风包裹感上衣(胶囊)</text>
+  <text x="451.0" y="281" text-anchor="middle" font-size="11" font-weight="400" fill="#0F172A">2027-03</text>
+  <text x="563.0" y="281" text-anchor="end" font-size="11" font-weight="700" fill="#0F766E">$18,000</text>
+  <text x="635.0" y="281" text-anchor="end" font-size="11" font-weight="400" fill="#0F172A">$18,000</text>
+  <text x="674.0" y="281" text-anchor="middle" font-size="11" font-weight="400" fill="#0F172A">—</text>
+  <text x="738.0" y="281" text-anchor="middle" font-size="11" font-weight="400" fill="#0F172A">—</text>
+  <text x="798.0" y="281" text-anchor="middle" font-size="11" font-weight="700" fill="#0F766E">余</text>
+  <rect x="834" y="266" width="90" height="22" rx="11.0" fill="#DCFCE7"/>
+  <text x="879.0" y="280.6" text-anchor="middle" font-size="10" font-weight="700" fill="#166534">正常</text>
+
+  <rect x="28" y="294" width="904" height="34" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.8"/>
+  <rect x="484" y="295" width="86" height="32" fill="#F0FDFA"/>
+  <rect x="570" y="295" width="72" height="32" fill="#FEF9C3" stroke="#EAB308" stroke-width="0.6"/>
+  <rect x="642" y="295" width="64" height="32" fill="#FEF9C3" stroke="#EAB308" stroke-width="0.6"/>
+  <rect x="706" y="295" width="64" height="32" fill="#FEF9C3" stroke="#EAB308" stroke-width="0.6"/>
+  <rect x="770" y="295" width="56" height="32" fill="#FEF9C3" stroke="#EAB308" stroke-width="0.6"/>
+  <text x="35.0" y="315" text-anchor="start" font-size="11" font-weight="400" fill="#0F172A">新品留白</text>
+  <text x="117.0" y="315" text-anchor="start" font-size="11" font-weight="700" fill="#0F172A">NEW-27Q1-OPEN</text>
+  <text x="239.0" y="315" text-anchor="start" font-size="11" font-weight="400" fill="#0F172A">[待买手分配的新品缺口位]</text>
+  <text x="451.0" y="315" text-anchor="middle" font-size="11" font-weight="400" fill="#0F172A">2027-03</text>
+  <text x="563.0" y="315" text-anchor="end" font-size="11" font-weight="700" fill="#0F766E">$0</text>
+  <text x="606.0" y="315" text-anchor="middle" font-size="11" font-weight="400" fill="#0F172A">—</text>
+  <text x="674.0" y="315" text-anchor="middle" font-size="11" font-weight="400" fill="#0F172A">—</text>
+  <text x="738.0" y="315" text-anchor="middle" font-size="11" font-weight="400" fill="#0F172A">—</text>
+  <text x="798.0" y="315" text-anchor="middle" font-size="11" font-weight="400" fill="#0F172A">—</text>
+  <rect x="834" y="300" width="90" height="22" rx="11.0" fill="#E0F2FE"/>
+  <text x="879.0" y="314.6" text-anchor="middle" font-size="10" font-weight="700" fill="#0369A1">留白缺口</text>
+
+  <rect x="28" y="328" width="904" height="34" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.8"/>
+  <rect x="484" y="329" width="86" height="32" fill="#F0FDFA"/>
+  <rect x="642" y="329" width="64" height="32" fill="#FEF9C3" stroke="#EAB308" stroke-width="0.6"/>
+  <rect x="706" y="329" width="64" height="32" fill="#FEF9C3" stroke="#EAB308" stroke-width="0.6"/>
+  <rect x="770" y="329" width="56" height="32" fill="#FEF9C3" stroke="#EAB308" stroke-width="0.6"/>
+  <text x="35.0" y="349" text-anchor="start" font-size="11" font-weight="400" fill="#0F172A">计划清货</text>
+  <text x="117.0" y="349" text-anchor="start" font-size="11" font-weight="700" fill="#0F172A">ACME-CLR-01</text>
+  <text x="239.0" y="349" text-anchor="start" font-size="11" font-weight="400" fill="#0F172A">撞色网纱压缩裤 (333件)</text>
+  <text x="451.0" y="349" text-anchor="middle" font-size="11" font-weight="400" fill="#0F172A">2024-08</text>
+  <text x="563.0" y="349" text-anchor="end" font-size="11" font-weight="700" fill="#0F766E">$5,325.66</text>
+  <text x="635.0" y="349" text-anchor="end" font-size="11" font-weight="400" fill="#0F172A">$5,325.66</text>
+  <text x="699.0" y="349" text-anchor="end" font-size="11" font-weight="400" fill="#0F172A">$2,000</text>
+  <text x="763.0" y="349" text-anchor="end" font-size="11" font-weight="400" fill="#0F172A">$1,800</text>
+  <text x="798.0" y="349" text-anchor="middle" font-size="11" font-weight="700" fill="#0F766E">余</text>
+  <rect x="834" y="334" width="90" height="22" rx="11.0" fill="#DCFCE7"/>
+  <text x="879.0" y="348.6" text-anchor="middle" font-size="10" font-weight="700" fill="#166534">≤90%上限</text>
+
+  <rect x="28" y="376" width="446" height="44" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="28" y="376" width="4" height="44" rx="2" fill="#0F766E"/>
+  <text x="42" y="394" font-size="11.5" font-weight="700" fill="#0F766E">1. 填“余”自动补齐差额</text>
+  <text x="42" y="411" font-size="10.5" fill="#334155">任选一月输入“余”或“REM”，系统自动算清季度目标剩余金额，无需手算。</text>
+  <rect x="486" y="376" width="446" height="44" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="486" y="376" width="4" height="44" rx="2" fill="#D97706"/>
+  <text x="500" y="394" font-size="11.5" font-weight="700" fill="#D97706">2. 上市前自动锁零拦截</text>
+  <text x="500" y="411" font-size="10.5" fill="#334155">*2027-02 上市的新品若误填 1 月 $2,500，有效值自动归零，3 月自动补足 $20K。</text>
+  <rect x="28" y="428" width="446" height="44" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="28" y="428" width="4" height="44" rx="2" fill="#0369A1"/>
+  <text x="42" y="446" font-size="11.5" font-weight="700" fill="#0369A1">3. 清货严守 90% 库存上限</text>
+  <text x="42" y="463" font-size="10.5" fill="#334155">ACME-CLR-01 严格向下截断至 $5,325.66（333件×$17.77×90%），绝不超卖。</text>
+  <rect x="486" y="428" width="446" height="44" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="486" y="428" width="4" height="44" rx="2" fill="#475569"/>
+  <text x="500" y="446" font-size="11.5" font-weight="700" fill="#475569">4. 真实留出新品增长缺口</text>
+  <text x="500" y="463" font-size="10.5" fill="#334155">NEW-27Q1-OPEN 保持 $0（$10.2 万缺口一目了然），把决策权留给买手团队。</text>
+</svg>

@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 516" width="960" height="516" role="img" aria-label="市场趋势信号与老款翻单三道关决策卡">
+  <defs>
+    <style>
+      text { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    </style>
+  </defs>
+  <rect width="960" height="516" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <path d="M 14 0 H 946 Q 960 0 960 14 V 74 H 0 V 14 Q 0 0 14 0 Z" fill="#0F172A"/>
+  <text x="28" y="34" font-size="16.5" font-weight="700" fill="#FFFFFF">市场趋势洞察与老款翻单“三道关”决策卡</text>
+  <text x="28" y="56" font-size="11.5" fill="#CBD5E1">区分“真需求”与“社媒一阵风” · 严防团队在过气老款上浪费大额采买预算</text>
+  <rect x="772" y="23" width="162" height="26" rx="13.0" fill="#1E293B"/>
+  <text x="853.0" y="40.1" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5EEAD4">页签 06 · 翻单三道关</text>
+
+  <rect x="28" y="90" width="904" height="174" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="44" y="116" font-size="13" font-weight="700" fill="#0F172A">A. 趋势生命周期与跨渠道信号冲突预警（全部数据源均在有效期内）</text>
+  <rect x="40" y="128" width="882" height="28" rx="4" fill="#1E293B"/>
+  <text x="81.0" y="146" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">编号</text>
+  <text x="260.0" y="146" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">趋势 / 款式主题</text>
+  <text x="444.0" y="146" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">社媒热度</text>
+  <text x="540.0" y="146" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">货架电商</text>
+  <text x="677.0" y="146" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">跨渠道校验结论</text>
+  <text x="843.0" y="146" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">企划建议</text>
+  <rect x="40" y="156" width="882" height="34" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.7"/>
+  <text x="81" y="177" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0F172A">TREND-01</text>
+  <text x="128" y="177" font-size="11" fill="#0F172A">短裤长 (25–26&quot;) 阔腿通勤休闲裤</text>
+  <text x="444" y="177" text-anchor="middle" font-size="10.5" font-weight="700" fill="#166534">上升</text>
+  <text x="540" y="177" text-anchor="middle" font-size="10.5" font-weight="700" fill="#166534">上升</text>
+  <rect x="600" y="162" width="154" height="22" rx="11.0" fill="#DCFCE7"/>
+  <text x="677.0" y="176.6" text-anchor="middle" font-size="10" font-weight="700" fill="#166534">跨渠道共振起势</text>
+
+  <text x="843" y="177" text-anchor="middle" font-size="10.5" font-weight="700" fill="#166534">重点投入（放量）</text>
+  <rect x="40" y="190" width="882" height="34" fill="#FFFBEB" stroke="#E2E8F0" stroke-width="0.7"/>
+  <text x="81" y="211" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0F172A">TREND-02</text>
+  <text x="128" y="211" font-size="11" fill="#0F172A">不对称镂空芭蕾风包裹上衣</text>
+  <text x="444" y="211" text-anchor="middle" font-size="10.5" font-weight="700" fill="#166534">上升</text>
+  <text x="540" y="211" text-anchor="middle" font-size="10.5" font-weight="700" fill="#B45309">持平</text>
+  <rect x="600" y="196" width="154" height="22" rx="11.0" fill="#FEF3C7"/>
+  <text x="677.0" y="210.6" text-anchor="middle" font-size="10" font-weight="700" fill="#92400E">渠道滞后 / 虚火预警</text>
+
+  <text x="843" y="211" text-anchor="middle" font-size="10.5" font-weight="700" fill="#92400E">仅小批量胶囊测款</text>
+  <rect x="40" y="224" width="882" height="34" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.7"/>
+  <text x="81" y="245" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0F172A">TREND-03</text>
+  <text x="128" y="245" font-size="11" fill="#0F172A">厚重撞色网纱压缩瑜伽裤</text>
+  <text x="444" y="245" text-anchor="middle" font-size="10.5" font-weight="700" fill="#991B1B">下滑</text>
+  <text x="540" y="245" text-anchor="middle" font-size="10.5" font-weight="700" fill="#991B1B">下滑</text>
+  <rect x="600" y="230" width="154" height="22" rx="11.0" fill="#FEE2E2"/>
+  <text x="677.0" y="244.6" text-anchor="middle" font-size="10" font-weight="700" fill="#991B1B">过气衰退趋势</text>
+
+  <text x="843" y="245" text-anchor="middle" font-size="10.5" font-weight="700" fill="#991B1B">退出 / 停止翻单</text>
+  <rect x="28" y="280" width="904" height="174" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="44" y="306" font-size="13" font-weight="700" fill="#0F172A">B. 老款翻单三道关评估表（必须三关全过才准翻单，缺一不可）</text>
+  <rect x="40" y="318" width="882" height="28" rx="4" fill="#1E293B"/>
+  <text x="105.0" y="336" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">老款 SPU</text>
+  <text x="215.0" y="336" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">关1:内部归因</text>
+  <text x="303.0" y="336" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">关2:外部趋势</text>
+  <text x="396.0" y="336" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">关3:无新品替代</text>
+  <text x="489.0" y="336" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">涉及预算</text>
+  <text x="607.0" y="336" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">三关裁决</text>
+  <text x="802.0" y="336" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">商业判断依据</text>
+  <rect x="40" y="346" width="882" height="34" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.7"/>
+  <text x="48" y="367" font-size="10.5" font-weight="700" fill="#0F172A">ACME-BRA-CORE04</text>
+  <rect x="184" y="352" width="62" height="22" rx="11.0" fill="#DCFCE7"/>
+  <text x="215.0" y="366.6" text-anchor="middle" font-size="10" font-weight="700" fill="#166534">通过</text>
+
+  <rect x="274" y="352" width="58" height="22" rx="11.0" fill="#DCFCE7"/>
+  <text x="303.0" y="366.6" text-anchor="middle" font-size="10" font-weight="700" fill="#166534">通过</text>
+
+  <rect x="360" y="352" width="72" height="22" rx="11.0" fill="#DCFCE7"/>
+  <text x="396.0" y="366.6" text-anchor="middle" font-size="10" font-weight="700" fill="#166534">通过</text>
+
+  <text x="524" y="367" text-anchor="end" font-size="11" font-weight="700" fill="#0F172A">$72,000</text>
+  <rect x="540" y="352" width="134" height="22" rx="11.0" fill="#DCFCE7"/>
+  <text x="607.0" y="366.6" text-anchor="middle" font-size="10" font-weight="700" fill="#166534">批准翻单</text>
+
+  <text x="690" y="367" font-size="10.5" fill="#334155">连续11周断码所致；交叉美背仍在上升</text>
+  <rect x="40" y="380" width="882" height="34" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.7"/>
+  <text x="48" y="401" font-size="10.5" font-weight="700" fill="#0F172A">ACME-LEG-OLD01</text>
+  <rect x="184" y="386" width="62" height="22" rx="11.0" fill="#DCFCE7"/>
+  <text x="215.0" y="400.6" text-anchor="middle" font-size="10" font-weight="700" fill="#166534">通过</text>
+
+  <rect x="274" y="386" width="58" height="22" rx="11.0" fill="#FEE2E2"/>
+  <text x="303.0" y="400.6" text-anchor="middle" font-size="10" font-weight="700" fill="#991B1B">不通过</text>
+
+  <rect x="360" y="386" width="72" height="22" rx="11.0" fill="#FEE2E2"/>
+  <text x="396.0" y="400.6" text-anchor="middle" font-size="10" font-weight="700" fill="#991B1B">不通过</text>
+
+  <text x="524" y="401" text-anchor="end" font-size="11" font-weight="700" fill="#0F172A">$135,000</text>
+  <rect x="540" y="386" width="134" height="22" rx="11.0" fill="#FEF3C7"/>
+  <text x="607.0" y="400.6" text-anchor="middle" font-size="10" font-weight="700" fill="#92400E">拆解转做新款</text>
+
+  <text x="690" y="401" font-size="10.5" fill="#334155">网纱过气且被无痕新款替代，转投新品</text>
+  <rect x="40" y="414" width="882" height="34" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.7"/>
+  <text x="48" y="435" font-size="10.5" font-weight="700" fill="#0F172A">ACME-TOP-OLD07</text>
+  <rect x="184" y="420" width="62" height="22" rx="11.0" fill="#FEE2E2"/>
+  <text x="215.0" y="434.6" text-anchor="middle" font-size="10" font-weight="700" fill="#991B1B">不通过</text>
+
+  <rect x="274" y="420" width="58" height="22" rx="11.0" fill="#FEE2E2"/>
+  <text x="303.0" y="434.6" text-anchor="middle" font-size="10" font-weight="700" fill="#991B1B">不通过</text>
+
+  <rect x="360" y="420" width="72" height="22" rx="11.0" fill="#DCFCE7"/>
+  <text x="396.0" y="434.6" text-anchor="middle" font-size="10" font-weight="700" fill="#166534">通过</text>
+
+  <text x="524" y="435" text-anchor="end" font-size="11" font-weight="700" fill="#0F172A">$48,000</text>
+  <rect x="540" y="420" width="134" height="22" rx="11.0" fill="#FEE2E2"/>
+  <text x="607.0" y="434.6" text-anchor="middle" font-size="10" font-weight="700" fill="#991B1B">清货退出</text>
+
+  <text x="690" y="435" font-size="10.5" fill="#334155">版型差评高(退货42%)+审美衰退，直接清货</text>
+  <rect x="28" y="468" width="904" height="34" rx="8" fill="#DCFCE7" stroke="#86EFAC" stroke-width="1"/>
+  <text x="44" y="489" font-size="12" font-weight="700" fill="#166534">直接业务价值：成功拦截 $183,000 无效老款翻单预算，精准转投到起势新品位（NEW-27Q1-03）。</text>
+</svg>

@@ -10,6 +10,8 @@ import re
 import subprocess
 import sys
 import unittest
+import xml.etree.ElementTree as ET
+import zipfile
 from decimal import Decimal
 from pathlib import Path
 
@@ -203,17 +205,87 @@ class TestRepoHygieneAndContracts(unittest.TestCase):
         self.assertEqual(sum(1 for r in rows if r["visibility"] == "Visible"), 15)
         self.assertEqual(sum(1 for r in rows if r["visibility"] == "Hidden"), 4)
 
+    def test_sample_workbook_and_visual_gallery(self) -> None:
+        wb_path = REPO_ROOT / "examples/acme_activewear_2027_plan.xlsx"
+        self.assertTrue(wb_path.exists(), "Missing sample Excel workbook")
+
+        expected_sheets = [
+            "01_Executive_Summary",
+            "02_TopDown_ForwardCover",
+            "03_Merchant_Worklist_Q1",
+            "04_MAP_Pricing_Governance",
+            "05_Stock_Transfer_Shortlist",
+            "06_Market_Rebuild_Triage",
+        ]
+        excel_errors = {"#REF!", "#DIV/0!", "#VALUE!", "#NAME?", "#N/A", "#NUM!", "#NULL!"}
+        formula_count = 0
+        found_errors = []
+
+        with zipfile.ZipFile(wb_path, "r") as zf:
+            wb_xml = ET.fromstring(zf.read("xl/workbook.xml"))
+            sheet_names = [
+                el.attrib["name"]
+                for el in wb_xml.iter()
+                if el.tag.endswith("}sheet") and "name" in el.attrib
+            ]
+            self.assertEqual(sheet_names, expected_sheets)
+
+            for fn in zf.namelist():
+                if fn.startswith("xl/worksheets/sheet") and fn.endswith(".xml"):
+                    root = ET.fromstring(zf.read(fn))
+                    for el in root.iter():
+                        if el.tag.endswith("}f"):
+                            formula_count += 1
+                        elif el.tag.endswith("}c") and el.attrib.get("t") == "e":
+                            found_errors.append(f"{fn}:{el.attrib.get('r')}")
+                        elif el.tag.endswith("}v") and el.text and el.text.strip() in excel_errors:
+                            found_errors.append(f"{fn}:{el.text}")
+
+        self.assertGreaterEqual(formula_count, 50, f"Expected live formulas in workbook, got {formula_count}")
+        self.assertEqual(found_errors, [], f"Excel formula errors found: {found_errors}")
+
+        expected_assets = [
+            "assets/executive_summary_preview.svg",
+            "assets/executive_summary_preview.zh-CN.svg",
+            "assets/forward_cover_comparison.svg",
+            "assets/forward_cover_comparison.zh-CN.svg",
+            "assets/merchant_worklist_preview.svg",
+            "assets/merchant_worklist_preview.zh-CN.svg",
+            "assets/governance_pricing_transfer.svg",
+            "assets/governance_pricing_transfer.zh-CN.svg",
+            "assets/market_rebuild_triage.svg",
+            "assets/market_rebuild_triage.zh-CN.svg",
+            "assets/social_preview.png",
+        ]
+        for rel in expected_assets:
+            p = REPO_ROOT / rel
+            self.assertTrue(p.exists(), f"Missing visual gallery asset: {rel}")
+            if p.suffix == ".svg":
+                ET.fromstring(p.read_text(encoding="utf-8"))
+
     def test_zero_private_leaks(self) -> None:
         leak_rules = [
             ("PRIVATE_LAN_IP", re.compile(r"\b192\.168\.\d+\.\d+\b|\b10\.\d+\.\d+\.\d+\b")),
             ("LOCAL_WIN_PATH", re.compile(r"[A-Za-z]:\\")),
             ("BEARER_OR_KEY", re.compile(r"(?i)(ghp_[a-z0-9]{20,}|sk-[a-z0-9]{20,}|bearer\s+(?!<)[a-z0-9_\-\.]{16,})")),
         ]
+        binary_exts = {".png", ".jpg", ".jpeg", ".gif", ".ico", ".webp", ".pdf"}
         for p in REPO_ROOT.rglob("*"):
             if not p.is_file() or ".git" in p.parts or "__pycache__" in p.parts:
                 continue
             self.assertFalse(p.name.endswith(".env") and not p.name.endswith(".example"), f"Real .env file found: {p}")
-            if p.name == "test_skills_suite.py":
+            if p.name == "test_skills_suite.py" or p.suffix.lower() in binary_exts:
+                continue
+            if p.suffix.lower() == ".xlsx":
+                with zipfile.ZipFile(p, "r") as zf:
+                    for member in zf.namelist():
+                        if member.endswith((".xml", ".rels")):
+                            txt = zf.read(member).decode("utf-8", errors="ignore")
+                            for label, pat in leak_rules:
+                                self.assertIsNone(
+                                    pat.search(txt),
+                                    f"Public leak [{label}] detected in {p.relative_to(REPO_ROOT)}::{member}",
+                                )
                 continue
             txt = p.read_text(encoding="utf-8", errors="ignore")
             for label, pat in leak_rules:

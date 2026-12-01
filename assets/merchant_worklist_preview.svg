@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 490" width="960" height="490" role="img" aria-label="15-Column Quarterly Merchant Worklist Preview">
+  <defs>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect width="960" height="490" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <path d="M 14 0 H 946 Q 960 0 960 14 V 74 H 0 V 14 Q 0 0 14 0 Z" fill="#0F172A"/>
+  <text x="28" y="34" font-size="16.5" font-weight="700" fill="#FFFFFF">Q1 Merchant Worklist — Clean Daily Input Grid (+4 Hidden Formula Columns)</text>
+  <text x="28" y="56" font-size="11.5" fill="#CBD5E1">Editable yellow cells for merchants · Pre-launch auto-lock · &#x27;余&#x27;/&#x27;REM&#x27; auto-remainder · Zero fake 100% fill</text>
+  <rect x="782" y="23" width="152" height="26" rx="13.0" fill="#1E293B"/>
+  <text x="858.0" y="40.1" text-anchor="middle" font-size="11.5" font-weight="700" fill="#FDE047">Tab 03 · 15-Col UI</text>
+
+  <rect x="28" y="88" width="904" height="30" rx="6" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1"/>
+  <text x="42" y="107" font-size="11.5" font-weight="700" fill="#0F766E">Q1 Target: $610,000   |   Allocated: $507,972 (83.3%)   |   Open Growth Gap: $102,028   |   Alerts: 1 Pre-Launch Blocked</text>
+  <rect x="28" y="128" width="904" height="30" rx="4" fill="#1E293B"/>
+  <text x="71.0" y="147" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">Role</text>
+  <text x="173.0" y="147" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">SPU / Slot</text>
+  <text x="325.0" y="147" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">Product Name</text>
+  <text x="451.0" y="147" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">Launch</text>
+  <text x="527.0" y="147" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">Qtr Plan</text>
+  <rect x="570" y="155" width="72" height="3" fill="#FACC15"/>
+  <text x="606.0" y="147" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">Cap (H)</text>
+  <rect x="642" y="155" width="64" height="3" fill="#FACC15"/>
+  <text x="674.0" y="147" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">Jan (I)</text>
+  <rect x="706" y="155" width="64" height="3" fill="#FACC15"/>
+  <text x="738.0" y="147" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">Feb (J)</text>
+  <rect x="770" y="155" width="56" height="3" fill="#FACC15"/>
+  <text x="798.0" y="147" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">Mar (K)</text>
+  <text x="879.0" y="147" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">Status Flag</text>
+  <rect x="28" y="158" width="904" height="34" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.8"/>
+  <rect x="484" y="159" width="86" height="32" fill="#F0FDFA"/>
+  <rect x="570" y="159" width="72" height="32" fill="#FEF9C3" stroke="#EAB308" stroke-width="0.6"/>
+  <rect x="642" y="159" width="64" height="32" fill="#FEF9C3" stroke="#EAB308" stroke-width="0.6"/>
+  <rect x="706" y="159" width="64" height="32" fill="#FEF9C3" stroke="#EAB308" stroke-width="0.6"/>
+  <rect x="770" y="159" width="56" height="32" fill="#FEF9C3" stroke="#EAB308" stroke-width="0.6"/>
+  <text x="35.0" y="179" text-anchor="start" font-size="11" font-weight="400" fill="#0F172A">Continuing</text>
+  <text x="121.0" y="179" text-anchor="start" font-size="11" font-weight="700" fill="#0F172A">ACME-CORE-01</text>
+  <text x="239.0" y="179" text-anchor="start" font-size="11" font-weight="400" fill="#0F172A">Sculpt High-Waist 7/8 Legging</text>
+  <text x="451.0" y="179" text-anchor="middle" font-size="11" font-weight="400" fill="#0F172A">2025-03</text>
+  <text x="563.0" y="179" text-anchor="end" font-size="11" font-weight="700" fill="#0F766E">$96,000</text>
+  <text x="635.0" y="179" text-anchor="end" font-size="11" font-weight="400" fill="#0F172A">$96,000</text>
+  <text x="699.0" y="179" text-anchor="end" font-size="11" font-weight="400" fill="#0F172A">$30,000</text>
+  <text x="763.0" y="179" text-anchor="end" font-size="11" font-weight="400" fill="#0F172A">$32,000</text>
+  <text x="798.0" y="179" text-anchor="middle" font-size="11" font-weight="700" fill="#0F766E">余</text>
+  <rect x="834" y="164" width="90" height="22" rx="11.0" fill="#DCFCE7"/>
+  <text x="879.0" y="178.6" text-anchor="middle" font-size="10" font-weight="700" fill="#166534">OK</text>
+
+  <rect x="28" y="192" width="904" height="34" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.8"/>
+  <rect x="484" y="193" width="86" height="32" fill="#F0FDFA"/>
+  <rect x="570" y="193" width="72" height="32" fill="#FEF9C3" stroke="#EAB308" stroke-width="0.6"/>
+  <rect x="642" y="193" width="64" height="32" fill="#FEF9C3" stroke="#EAB308" stroke-width="0.6"/>
+  <rect x="706" y="193" width="64" height="32" fill="#FEF9C3" stroke="#EAB308" stroke-width="0.6"/>
+  <rect x="770" y="193" width="56" height="32" fill="#FEF9C3" stroke="#EAB308" stroke-width="0.6"/>
+  <text x="35.0" y="213" text-anchor="start" font-size="11" font-weight="400" fill="#0F172A">Continuing</text>
+  <text x="121.0" y="213" text-anchor="start" font-size="11" font-weight="700" fill="#0F172A">ACME-BRA-CORE04</text>
+  <text x="239.0" y="213" text-anchor="start" font-size="11" font-weight="400" fill="#0F172A">Cross-Back Studio Support Bra</text>
+  <text x="451.0" y="213" text-anchor="middle" font-size="11" font-weight="400" fill="#0F172A">2025-09</text>
+  <text x="563.0" y="213" text-anchor="end" font-size="11" font-weight="700" fill="#0F766E">$72,000</text>
+  <text x="635.0" y="213" text-anchor="end" font-size="11" font-weight="400" fill="#0F172A">$72,000</text>
+  <text x="699.0" y="213" text-anchor="end" font-size="11" font-weight="400" fill="#0F172A">$22,000</text>
+  <text x="738.0" y="213" text-anchor="middle" font-size="11" font-weight="700" fill="#0F766E">余</text>
+  <text x="819.0" y="213" text-anchor="end" font-size="11" font-weight="400" fill="#0F172A">$26,000</text>
+  <rect x="834" y="198" width="90" height="22" rx="11.0" fill="#DCFCE7"/>
+  <text x="879.0" y="212.6" text-anchor="middle" font-size="10" font-weight="700" fill="#166534">OK</text>
+
+  <rect x="28" y="226" width="904" height="34" fill="#FFFBEB" stroke="#E2E8F0" stroke-width="0.8"/>
+  <rect x="484" y="227" width="86" height="32" fill="#F0FDFA"/>
+  <rect x="570" y="227" width="72" height="32" fill="#FEF9C3" stroke="#EAB308" stroke-width="0.6"/>
+  <rect x="642" y="227" width="64" height="32" fill="#FEF9C3" stroke="#EAB308" stroke-width="0.6"/>
+  <rect x="706" y="227" width="64" height="32" fill="#FEF9C3" stroke="#EAB308" stroke-width="0.6"/>
+  <rect x="770" y="227" width="56" height="32" fill="#FEF9C3" stroke="#EAB308" stroke-width="0.6"/>
+  <text x="35.0" y="247" text-anchor="start" font-size="11" font-weight="400" fill="#0F172A">NEW</text>
+  <text x="121.0" y="247" text-anchor="start" font-size="11" font-weight="700" fill="#0F172A">NEW-27Q1-01</text>
+  <text x="239.0" y="247" text-anchor="start" font-size="11" font-weight="400" fill="#0F172A">Wide-Leg Commuter Pant (25&quot;)</text>
+  <text x="451.0" y="247" text-anchor="middle" font-size="11" font-weight="400" fill="#0F172A">2027-02</text>
+  <text x="563.0" y="247" text-anchor="end" font-size="11" font-weight="700" fill="#0F766E">$36,000</text>
+  <text x="635.0" y="247" text-anchor="end" font-size="11" font-weight="400" fill="#0F172A">$36,000</text>
+  <text x="699.0" y="247" text-anchor="end" font-size="11" font-weight="700" fill="#B45309">$2,500*</text>
+  <text x="763.0" y="247" text-anchor="end" font-size="11" font-weight="400" fill="#0F172A">$16,000</text>
+  <text x="798.0" y="247" text-anchor="middle" font-size="11" font-weight="700" fill="#0F766E">余</text>
+  <rect x="834" y="232" width="90" height="22" rx="11.0" fill="#FEF3C7"/>
+  <text x="879.0" y="246.6" text-anchor="middle" font-size="10" font-weight="700" fill="#92400E">PRE-LAUNCH</text>
+
+  <rect x="28" y="260" width="904" height="34" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.8"/>
+  <rect x="484" y="261" width="86" height="32" fill="#F0FDFA"/>
+  <rect x="570" y="261" width="72" height="32" fill="#FEF9C3" stroke="#EAB308" stroke-width="0.6"/>
+  <rect x="642" y="261" width="64" height="32" fill="#FEF9C3" stroke="#EAB308" stroke-width="0.6"/>
+  <rect x="706" y="261" width="64" height="32" fill="#FEF9C3" stroke="#EAB308" stroke-width="0.6"/>
+  <rect x="770" y="261" width="56" height="32" fill="#FEF9C3" stroke="#EAB308" stroke-width="0.6"/>
+  <text x="35.0" y="281" text-anchor="start" font-size="11" font-weight="400" fill="#0F172A">NEW</text>
+  <text x="121.0" y="281" text-anchor="start" font-size="11" font-weight="700" fill="#0F172A">NEW-27Q1-02</text>
+  <text x="239.0" y="281" text-anchor="start" font-size="11" font-weight="400" fill="#0F172A">Studio Wrap Capsule (Test)</text>
+  <text x="451.0" y="281" text-anchor="middle" font-size="11" font-weight="400" fill="#0F172A">2027-03</text>
+  <text x="563.0" y="281" text-anchor="end" font-size="11" font-weight="700" fill="#0F766E">$18,000</text>
+  <text x="635.0" y="281" text-anchor="end" font-size="11" font-weight="400" fill="#0F172A">$18,000</text>
+  <text x="674.0" y="281" text-anchor="middle" font-size="11" font-weight="400" fill="#0F172A">—</text>
+  <text x="738.0" y="281" text-anchor="middle" font-size="11" font-weight="400" fill="#0F172A">—</text>
+  <text x="798.0" y="281" text-anchor="middle" font-size="11" font-weight="700" fill="#0F766E">余</text>
+  <rect x="834" y="266" width="90" height="22" rx="11.0" fill="#DCFCE7"/>
+  <text x="879.0" y="280.6" text-anchor="middle" font-size="10" font-weight="700" fill="#166534">OK</text>
+
+  <rect x="28" y="294" width="904" height="34" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.8"/>
+  <rect x="484" y="295" width="86" height="32" fill="#F0FDFA"/>
+  <rect x="570" y="295" width="72" height="32" fill="#FEF9C3" stroke="#EAB308" stroke-width="0.6"/>
+  <rect x="642" y="295" width="64" height="32" fill="#FEF9C3" stroke="#EAB308" stroke-width="0.6"/>
+  <rect x="706" y="295" width="64" height="32" fill="#FEF9C3" stroke="#EAB308" stroke-width="0.6"/>
+  <rect x="770" y="295" width="56" height="32" fill="#FEF9C3" stroke="#EAB308" stroke-width="0.6"/>
+  <text x="35.0" y="315" text-anchor="start" font-size="11" font-weight="400" fill="#0F172A">NEW</text>
+  <text x="121.0" y="315" text-anchor="start" font-size="11" font-weight="700" fill="#0F172A">NEW-27Q1-OPEN</text>
+  <text x="239.0" y="315" text-anchor="start" font-size="11" font-weight="400" fill="#0F172A">[Open Growth Slot — Merchant]</text>
+  <text x="451.0" y="315" text-anchor="middle" font-size="11" font-weight="400" fill="#0F172A">2027-03</text>
+  <text x="563.0" y="315" text-anchor="end" font-size="11" font-weight="700" fill="#0F766E">$0</text>
+  <text x="606.0" y="315" text-anchor="middle" font-size="11" font-weight="400" fill="#0F172A">—</text>
+  <text x="674.0" y="315" text-anchor="middle" font-size="11" font-weight="400" fill="#0F172A">—</text>
+  <text x="738.0" y="315" text-anchor="middle" font-size="11" font-weight="400" fill="#0F172A">—</text>
+  <text x="798.0" y="315" text-anchor="middle" font-size="11" font-weight="400" fill="#0F172A">—</text>
+  <rect x="834" y="300" width="90" height="22" rx="11.0" fill="#E0F2FE"/>
+  <text x="879.0" y="314.6" text-anchor="middle" font-size="10" font-weight="700" fill="#0369A1">OPEN GAP</text>
+
+  <rect x="28" y="328" width="904" height="34" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.8"/>
+  <rect x="484" y="329" width="86" height="32" fill="#F0FDFA"/>
+  <rect x="642" y="329" width="64" height="32" fill="#FEF9C3" stroke="#EAB308" stroke-width="0.6"/>
+  <rect x="706" y="329" width="64" height="32" fill="#FEF9C3" stroke="#EAB308" stroke-width="0.6"/>
+  <rect x="770" y="329" width="56" height="32" fill="#FEF9C3" stroke="#EAB308" stroke-width="0.6"/>
+  <text x="35.0" y="349" text-anchor="start" font-size="11" font-weight="400" fill="#0F172A">Clearance</text>
+  <text x="121.0" y="349" text-anchor="start" font-size="11" font-weight="700" fill="#0F172A">ACME-CLR-01</text>
+  <text x="239.0" y="349" text-anchor="start" font-size="11" font-weight="400" fill="#0F172A">Heavy Contrast-Mesh (333 u)</text>
+  <text x="451.0" y="349" text-anchor="middle" font-size="11" font-weight="400" fill="#0F172A">2024-08</text>
+  <text x="563.0" y="349" text-anchor="end" font-size="11" font-weight="700" fill="#0F766E">$5,325.66</text>
+  <text x="635.0" y="349" text-anchor="end" font-size="11" font-weight="400" fill="#0F172A">$5,325.66</text>
+  <text x="699.0" y="349" text-anchor="end" font-size="11" font-weight="400" fill="#0F172A">$2,000</text>
+  <text x="763.0" y="349" text-anchor="end" font-size="11" font-weight="400" fill="#0F172A">$1,800</text>
+  <text x="798.0" y="349" text-anchor="middle" font-size="11" font-weight="700" fill="#0F766E">余</text>
+  <rect x="834" y="334" width="90" height="22" rx="11.0" fill="#DCFCE7"/>
+  <text x="879.0" y="348.6" text-anchor="middle" font-size="10" font-weight="700" fill="#166534">≤90% CAP</text>
+
+  <rect x="28" y="376" width="446" height="44" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="28" y="376" width="4" height="44" rx="2" fill="#0F766E"/>
+  <text x="42" y="394" font-size="11.5" font-weight="700" fill="#0F766E">1. Auto-Remainder (&#x27;余&#x27; / &#x27;REM&#x27;)</text>
+  <text x="42" y="411" font-size="10.5" fill="#334155">Type &#x27;余&#x27; or &#x27;REM&#x27; in one month; Excel auto-fills the exact remainder of Qtr Cap H.</text>
+  <rect x="486" y="376" width="446" height="44" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="486" y="376" width="4" height="44" rx="2" fill="#D97706"/>
+  <text x="500" y="394" font-size="11.5" font-weight="700" fill="#D97706">2. Pre-Launch Auto-Lock</text>
+  <text x="500" y="411" font-size="10.5" fill="#334155">*Jan $2,500 on a 2027-02 NEW launch is auto-zeroed; Mar absorbs $20K so Q1 stays $36K.</text>
+  <rect x="28" y="428" width="446" height="44" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="28" y="428" width="4" height="44" rx="2" fill="#0369A1"/>
+  <text x="42" y="446" font-size="11.5" font-weight="700" fill="#0369A1">3. Hard 90% Clearance Cap</text>
+  <text x="42" y="463" font-size="10.5" fill="#334155">ACME-CLR-01 capped at 90% on-hand value (floored to $5,325.66). Never over-planned.</text>
+  <rect x="486" y="428" width="446" height="44" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="486" y="428" width="4" height="44" rx="2" fill="#475569"/>
+  <text x="500" y="446" font-size="11.5" font-weight="700" fill="#475569">4. Real Open Growth Gaps</text>
+  <text x="500" y="463" font-size="10.5" fill="#334155">NEW-27Q1-OPEN stays $0 ($102K gap visible) so human merchants pick the winning drop.</text>
+</svg>

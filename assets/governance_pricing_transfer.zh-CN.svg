@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 536" width="960" height="536" role="img" aria-label="跨渠道控价底线与五维库存调拨治理">
+  <defs>
+    <style>
+      text { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    </style>
+  </defs>
+  <rect width="960" height="536" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <path d="M 14 0 H 946 Q 960 0 960 14 V 74 H 0 V 14 Q 0 0 14 0 Z" fill="#0F172A"/>
+  <text x="28" y="34" font-size="16.5" font-weight="700" fill="#FFFFFF">独立跨渠道治理页签 — 控价底线（MAP）与滞销库存调拨</text>
+  <text x="28" y="56" font-size="11.5" fill="#CBD5E1">不把买手工作表做烂：跨渠道破价风险与仓间库存调拨单列成表，管理层一眼拍板</text>
+  <rect x="814" y="23" width="120" height="26" rx="13.0" fill="#1E293B"/>
+  <text x="874.0" y="40.1" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5EEAD4">页签 04 &amp; 05</text>
+
+  <rect x="28" y="90" width="904" height="206" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="44" y="116" font-size="13" font-weight="700" fill="#0F172A">A. 跨渠道控价底线监控（各渠道实售净价必须 ≥ 官网净价的 80%）</text>
+  <rect x="772" y="99" width="148" height="24" rx="12.0" fill="#FEE2E2"/>
+  <text x="846.0" y="114.8" text-anchor="middle" font-size="10.5" font-weight="700" fill="#991B1B">6 项达标 · 2 项破价</text>
+
+  <rect x="40" y="130" width="882" height="28" rx="4" fill="#1E293B"/>
+  <text x="99.0" y="148" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">SPU</text>
+  <text x="247.0" y="148" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">商品名称</text>
+  <text x="393.0" y="148" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">渠道</text>
+  <text x="487.0" y="148" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">官网净价</text>
+  <text x="561.0" y="148" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">80%底线</text>
+  <text x="636.0" y="148" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">渠道净价</text>
+  <text x="705.0" y="148" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">占比</text>
+  <text x="774.0" y="148" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">状态</text>
+  <text x="867.0" y="148" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">建议动作</text>
+  <rect x="40" y="158" width="882" height="32" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.7"/>
+  <text x="46.0" y="178" text-anchor="start" font-size="10.5" font-weight="700" fill="#0F172A">ACME-CORE-01</text>
+  <text x="164.0" y="178" text-anchor="start" font-size="10.5" font-weight="400" fill="#0F172A">高腰塑形七分裤</text>
+  <text x="393.0" y="178" text-anchor="middle" font-size="10.5" font-weight="400" fill="#0F172A">亚马逊</text>
+  <text x="518.0" y="178" text-anchor="end" font-size="10.5" font-weight="400" fill="#0F172A">$45.00</text>
+  <text x="592.0" y="178" text-anchor="end" font-size="10.5" font-weight="400" fill="#0F172A">$36.00</text>
+  <text x="668.0" y="178" text-anchor="end" font-size="10.5" font-weight="400" fill="#0F172A">$38.50</text>
+  <text x="730.0" y="178" text-anchor="end" font-size="10.5" font-weight="400" fill="#0F172A">85.6%</text>
+  <rect x="744" y="163" width="60" height="22" rx="11.0" fill="#DCFCE7"/>
+  <text x="774.0" y="177.6" text-anchor="middle" font-size="10" font-weight="700" fill="#166534">达标</text>
+
+  <text x="818" y="178" font-size="10.5" font-weight="400" fill="#475569">维持现有限价</text>
+  <rect x="40" y="190" width="882" height="32" fill="#FEF2F2" stroke="#E2E8F0" stroke-width="0.7"/>
+  <text x="46.0" y="210" text-anchor="start" font-size="10.5" font-weight="700" fill="#0F172A">ACME-CORE-01</text>
+  <text x="164.0" y="210" text-anchor="start" font-size="10.5" font-weight="400" fill="#0F172A">高腰塑形七分裤</text>
+  <text x="393.0" y="210" text-anchor="middle" font-size="10.5" font-weight="400" fill="#0F172A">社交电商</text>
+  <text x="518.0" y="210" text-anchor="end" font-size="10.5" font-weight="400" fill="#0F172A">$45.00</text>
+  <text x="592.0" y="210" text-anchor="end" font-size="10.5" font-weight="400" fill="#0F172A">$36.00</text>
+  <text x="668.0" y="210" text-anchor="end" font-size="10.5" font-weight="700" fill="#991B1B">$27.00</text>
+  <text x="730.0" y="210" text-anchor="end" font-size="10.5" font-weight="700" fill="#991B1B">60.0%</text>
+  <rect x="744" y="195" width="60" height="22" rx="11.0" fill="#FEE2E2"/>
+  <text x="774.0" y="209.6" text-anchor="middle" font-size="10" font-weight="700" fill="#991B1B">破价</text>
+
+  <text x="818" y="210" font-size="10.5" font-weight="700" fill="#991B1B">提价 +$9.00</text>
+  <rect x="40" y="222" width="882" height="32" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.7"/>
+  <text x="46.0" y="242" text-anchor="start" font-size="10.5" font-weight="700" fill="#0F172A">ACME-CORE-02</text>
+  <text x="164.0" y="242" text-anchor="start" font-size="10.5" font-weight="400" fill="#0F172A">罗纹塑形微喇连体衣</text>
+  <text x="393.0" y="242" text-anchor="middle" font-size="10.5" font-weight="400" fill="#0F172A">社交电商</text>
+  <text x="518.0" y="242" text-anchor="end" font-size="10.5" font-weight="400" fill="#0F172A">$54.00</text>
+  <text x="592.0" y="242" text-anchor="end" font-size="10.5" font-weight="400" fill="#0F172A">$43.20</text>
+  <text x="668.0" y="242" text-anchor="end" font-size="10.5" font-weight="400" fill="#0F172A">$43.20</text>
+  <text x="730.0" y="242" text-anchor="end" font-size="10.5" font-weight="400" fill="#0F172A">80.0%</text>
+  <rect x="744" y="227" width="60" height="22" rx="11.0" fill="#DCFCE7"/>
+  <text x="774.0" y="241.6" text-anchor="middle" font-size="10" font-weight="700" fill="#166534">达标</text>
+
+  <text x="818" y="242" font-size="10.5" font-weight="400" fill="#475569">贴近底线盯防</text>
+  <rect x="40" y="254" width="882" height="32" fill="#FEF2F2" stroke="#E2E8F0" stroke-width="0.7"/>
+  <text x="46.0" y="274" text-anchor="start" font-size="10.5" font-weight="700" fill="#0F172A">ACME-SHRT-03</text>
+  <text x="164.0" y="274" text-anchor="start" font-size="10.5" font-weight="400" fill="#0F172A">高腰六分骑行短裤</text>
+  <text x="393.0" y="274" text-anchor="middle" font-size="10.5" font-weight="400" fill="#0F172A">社交电商</text>
+  <text x="518.0" y="274" text-anchor="end" font-size="10.5" font-weight="400" fill="#0F172A">$34.00</text>
+  <text x="592.0" y="274" text-anchor="end" font-size="10.5" font-weight="400" fill="#0F172A">$27.20</text>
+  <text x="668.0" y="274" text-anchor="end" font-size="10.5" font-weight="700" fill="#991B1B">$24.50</text>
+  <text x="730.0" y="274" text-anchor="end" font-size="10.5" font-weight="700" fill="#991B1B">72.1%</text>
+  <rect x="744" y="259" width="60" height="22" rx="11.0" fill="#FEE2E2"/>
+  <text x="774.0" y="273.6" text-anchor="middle" font-size="10" font-weight="700" fill="#991B1B">破价</text>
+
+  <text x="818" y="274" font-size="10.5" font-weight="700" fill="#991B1B">提价 +$2.70</text>
+  <rect x="28" y="312" width="904" height="206" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="44" y="338" font-size="13" font-weight="700" fill="#0F172A">B. 跨仓物理调拨 5 维门槛清单（≥200件 · ≥$1.5K · ≥6月销 · 目标在售 · 年销≥$10K）</text>
+  <rect x="732" y="321" width="188" height="24" rx="12.0" fill="#CCFBF1"/>
+  <text x="826.0" y="336.8" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0F766E">可调拨 700 件 · $5,680 成本</text>
+
+  <rect x="40" y="352" width="882" height="28" rx="4" fill="#1E293B"/>
+  <text x="99.0" y="370" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">SPU</text>
+  <text x="234.0" y="370" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">调拨方向</text>
+  <text x="347.0" y="370" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">富余库存</text>
+  <text x="423.0" y="370" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">库存成本</text>
+  <text x="495.0" y="370" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">月销比</text>
+  <text x="561.0" y="370" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">在售款</text>
+  <text x="635.0" y="370" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">目标年销</text>
+  <text x="719.0" y="370" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">五维判定</text>
+  <text x="842.0" y="370" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">调拨建议</text>
+  <rect x="40" y="380" width="882" height="32" fill="#F0FDFA" stroke="#E2E8F0" stroke-width="0.7"/>
+  <text x="46.0" y="400" text-anchor="start" font-size="10.5" font-weight="700" fill="#0F172A">ACME-CORE-02</text>
+  <text x="234.0" y="400" text-anchor="middle" font-size="10.5" font-weight="400" fill="#0F172A">官网仓 → 亚马逊 FBA</text>
+  <text x="378.0" y="400" text-anchor="end" font-size="10.5" font-weight="400" fill="#0F172A">600 件</text>
+  <text x="456.0" y="400" text-anchor="end" font-size="10.5" font-weight="400" fill="#0F172A">$4,800</text>
+  <text x="522.0" y="400" text-anchor="end" font-size="10.5" font-weight="400" fill="#0F172A">8.0 月</text>
+  <text x="561.0" y="400" text-anchor="middle" font-size="10.5" font-weight="400" fill="#0F172A">是</text>
+  <text x="670.0" y="400" text-anchor="end" font-size="10.5" font-weight="400" fill="#0F172A">$18,500</text>
+  <rect x="682" y="385" width="74" height="22" rx="11.0" fill="#DCFCE7"/>
+  <text x="719.0" y="399.6" text-anchor="middle" font-size="10" font-weight="700" fill="#166534">建议调拨</text>
+
+  <text x="770" y="400" font-size="10.5" font-weight="700" fill="#0F766E">调出 300 件 ($2,400)</text>
+  <rect x="40" y="412" width="882" height="32" fill="#F0FDFA" stroke="#E2E8F0" stroke-width="0.7"/>
+  <text x="46.0" y="432" text-anchor="start" font-size="10.5" font-weight="700" fill="#0F172A">ACME-CORE-05</text>
+  <text x="234.0" y="432" text-anchor="middle" font-size="10.5" font-weight="400" fill="#0F172A">亚马逊 FBA → 官网仓</text>
+  <text x="378.0" y="432" text-anchor="end" font-size="10.5" font-weight="400" fill="#0F172A">480 件</text>
+  <text x="456.0" y="432" text-anchor="end" font-size="10.5" font-weight="400" fill="#0F172A">$4,320</text>
+  <text x="522.0" y="432" text-anchor="end" font-size="10.5" font-weight="400" fill="#0F172A">7.2 月</text>
+  <text x="561.0" y="432" text-anchor="middle" font-size="10.5" font-weight="400" fill="#0F172A">是</text>
+  <text x="670.0" y="432" text-anchor="end" font-size="10.5" font-weight="400" fill="#0F172A">$29,400</text>
+  <rect x="682" y="417" width="74" height="22" rx="11.0" fill="#DCFCE7"/>
+  <text x="719.0" y="431.6" text-anchor="middle" font-size="10" font-weight="700" fill="#166534">建议调拨</text>
+
+  <text x="770" y="432" font-size="10.5" font-weight="700" fill="#0F766E">调出 240 件 ($2,160)</text>
+  <rect x="40" y="444" width="882" height="32" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.7"/>
+  <text x="46.0" y="464" text-anchor="start" font-size="10.5" font-weight="700" fill="#0F172A">ACME-SLOW-09</text>
+  <text x="234.0" y="464" text-anchor="middle" font-size="10.5" font-weight="400" fill="#0F172A">官网仓 → 亚马逊 FBA</text>
+  <text x="378.0" y="464" text-anchor="end" font-size="10.5" font-weight="400" fill="#0F172A">150 件</text>
+  <text x="456.0" y="464" text-anchor="end" font-size="10.5" font-weight="400" fill="#0F172A">$900</text>
+  <text x="522.0" y="464" text-anchor="end" font-size="10.5" font-weight="400" fill="#0F172A">7.5 月</text>
+  <text x="561.0" y="464" text-anchor="middle" font-size="10.5" font-weight="400" fill="#0F172A">是</text>
+  <text x="670.0" y="464" text-anchor="end" font-size="10.5" font-weight="400" fill="#0F172A">$9,000</text>
+  <rect x="682" y="449" width="74" height="22" rx="11.0" fill="#F1F5F9"/>
+  <text x="719.0" y="463.6" text-anchor="middle" font-size="10" font-weight="700" fill="#64748B">暂缓</text>
+
+  <text x="770" y="464" font-size="10.5" font-weight="400" fill="#64748B">件数/金额/年销未达标</text>
+  <rect x="40" y="476" width="882" height="32" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.7"/>
+  <text x="46.0" y="496" text-anchor="start" font-size="10.5" font-weight="700" fill="#0F172A">ACME-LEG-OLD01</text>
+  <text x="234.0" y="496" text-anchor="middle" font-size="10.5" font-weight="400" fill="#0F172A">亚马逊 FBA → 官网仓</text>
+  <text x="378.0" y="496" text-anchor="end" font-size="10.5" font-weight="400" fill="#0F172A">360 件</text>
+  <text x="456.0" y="496" text-anchor="end" font-size="10.5" font-weight="400" fill="#0F172A">$2,880</text>
+  <text x="522.0" y="496" text-anchor="end" font-size="10.5" font-weight="400" fill="#0F172A">9.5 月</text>
+  <text x="561.0" y="496" text-anchor="middle" font-size="10.5" font-weight="400" fill="#991B1B">否</text>
+  <text x="670.0" y="496" text-anchor="end" font-size="10.5" font-weight="400" fill="#0F172A">$11,200</text>
+  <rect x="682" y="481" width="74" height="22" rx="11.0" fill="#F1F5F9"/>
+  <text x="719.0" y="495.6" text-anchor="middle" font-size="10" font-weight="700" fill="#64748B">暂缓</text>
+
+  <text x="770" y="496" font-size="10.5" font-weight="400" fill="#64748B">非在售淘汰款不调拨</text>
+</svg>

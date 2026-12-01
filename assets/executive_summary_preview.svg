@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" role="img" aria-label="Acme Activewear 2027 Annual Merchandising Plan Executive Summary">
+  <defs>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect width="960" height="520" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <path d="M 14 0 H 946 Q 960 0 960 14 V 74 H 0 V 14 Q 0 0 14 0 Z" fill="#0F172A"/>
+  <text x="28" y="34" font-size="17" font-weight="700" fill="#FFFFFF">ACME ACTIVEWEAR — 2027 Annual Plan · Executive Health Readout</text>
+  <text x="28" y="56" font-size="12" fill="#CBD5E1">100% synthetic retail case · All figures reconcile live across the 6-tab sample Excel workbook</text>
+  <rect x="782" y="23" width="152" height="26" rx="13.0" fill="#1E293B"/>
+  <text x="858.0" y="40.1" text-anchor="middle" font-size="11.5" font-weight="700" fill="#5EEAD4">Tab 01 · Live Summary</text>
+
+  <rect x="28" y="90" width="172" height="92" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="28" y="90" width="172" height="4" rx="2" fill="#0F172A"/>
+  <text x="42" y="114" font-size="10.5" font-weight="700" fill="#64748B">2027 TARGET</text>
+  <text x="42" y="146" font-size="24" font-weight="800" fill="#0F172A">$6.20M</text>
+  <text x="42" y="168" font-size="10.5" fill="#475569">+21.1% vs. $5.12M LY</text>
+  <rect x="211" y="90" width="172" height="92" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="211" y="90" width="172" height="4" rx="2" fill="#0F766E"/>
+  <text x="225" y="114" font-size="10.5" font-weight="700" fill="#64748B">ALLOCATED PLAN</text>
+  <text x="225" y="146" font-size="24" font-weight="800" fill="#0F766E">$4.96M</text>
+  <text x="225" y="168" font-size="10.5" fill="#475569">80.0% fill · $1.24M gap</text>
+  <rect x="394" y="90" width="172" height="92" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="394" y="90" width="172" height="4" rx="2" fill="#0F766E"/>
+  <text x="408" y="114" font-size="10.5" font-weight="700" fill="#64748B">BLENDED MARGIN</text>
+  <text x="408" y="146" font-size="24" font-weight="800" fill="#0F766E">61.4%</text>
+  <text x="408" y="168" font-size="10.5" fill="#475569">80% MAP floor guarded</text>
+  <rect x="577" y="90" width="172" height="92" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="577" y="90" width="172" height="4" rx="2" fill="#15803D"/>
+  <text x="591" y="114" font-size="10.5" font-weight="700" fill="#64748B">STOCKOUT MONTHS</text>
+  <text x="591" y="146" font-size="24" font-weight="800" fill="#15803D">0 mos</text>
+  <text x="591" y="168" font-size="10.5" fill="#475569">Down from 3 (50/50 split)</text>
+  <rect x="760" y="90" width="172" height="92" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="760" y="90" width="172" height="4" rx="2" fill="#B91C1C"/>
+  <text x="774" y="114" font-size="10.5" font-weight="700" fill="#64748B">ALERTS FLAGGED</text>
+  <text x="774" y="146" font-size="24" font-weight="800" fill="#B91C1C">2 MAP</text>
+  <text x="774" y="168" font-size="10.5" fill="#475569">700 units · $183K saved</text>
+  <rect x="28" y="200" width="462" height="274" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="44" y="226" font-size="13.5" font-weight="700" fill="#0F172A">Channel Revenue Plan vs. Open New-Product Gap</text>
+  <rect x="44" y="238" width="12" height="10" rx="2" fill="#0F766E"/>
+  <text x="62" y="247" font-size="11" fill="#334155">Allocated Plan (80%)</text>
+  <rect x="200" y="238" width="12" height="10" rx="2" fill="#BAE6FD" stroke="#38BDF8" stroke-width="0.8"/>
+  <text x="218" y="247" font-size="11" fill="#334155">Open Growth Gap (20% — left for merchants)</text>
+  <text x="44" y="276" font-size="12.5" font-weight="700" fill="#0F172A">DTC Web</text>
+  <text x="472" y="276" text-anchor="end" font-size="12.5" font-weight="700" fill="#0F172A">$2.85M</text>
+  <rect x="44" y="284" width="428.0" height="18" rx="4" fill="#E0F2FE" stroke="#7DD3FC" stroke-width="1"/>
+  <rect x="44" y="284" width="351.0" height="18" rx="4" fill="#0F766E"/>
+  <text x="44" y="316" font-size="10.5" fill="#475569">$2.34M filled · $0.51M open · 68.5% GM</text>
+  <text x="44" y="340" font-size="12.5" font-weight="700" fill="#0F172A">Amazon Marketplace</text>
+  <text x="472" y="340" text-anchor="end" font-size="12.5" font-weight="700" fill="#0F172A">$2.25M</text>
+  <rect x="44" y="348" width="337.9" height="18" rx="4" fill="#E0F2FE" stroke="#7DD3FC" stroke-width="1"/>
+  <rect x="44" y="348" width="273.7" height="18" rx="4" fill="#0F766E"/>
+  <text x="44" y="380" font-size="10.5" fill="#475569">$1.82M filled · $0.43M open · 57.2% GM</text>
+  <text x="44" y="404" font-size="12.5" font-weight="700" fill="#0F172A">Social Commerce</text>
+  <text x="472" y="404" text-anchor="end" font-size="12.5" font-weight="700" fill="#0F172A">$1.10M</text>
+  <rect x="44" y="412" width="165.2" height="18" rx="4" fill="#E0F2FE" stroke="#7DD3FC" stroke-width="1"/>
+  <rect x="44" y="412" width="120.3" height="18" rx="4" fill="#0F766E"/>
+  <text x="44" y="444" font-size="10.5" fill="#475569">$0.80M filled · $0.30M open · 51.6% GM</text>
+  <rect x="508" y="200" width="424" height="274" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="524" y="226" font-size="13.5" font-weight="700" fill="#0F172A">Live Cross-Tab Plan Health Checks</text>
+  <rect x="524" y="244" width="392" height="36" rx="7" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.9"/>
+  <rect x="532" y="251" width="64" height="22" rx="11.0" fill="#DCFCE7"/>
+  <text x="564.0" y="265.8" text-anchor="middle" font-size="10.5" font-weight="700" fill="#166534">PASS</text>
+
+  <text x="608" y="260" font-size="11.5" font-weight="700" fill="#0F172A">Forward-Cover Floor</text>
+  <text x="608" y="274" font-size="10.5" fill="#475569">1.80x min · 0 stockouts (Tab 02)</text>
+  <rect x="524" y="288" width="392" height="36" rx="7" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.9"/>
+  <rect x="532" y="295" width="64" height="22" rx="11.0" fill="#FEF3C7"/>
+  <text x="564.0" y="309.8" text-anchor="middle" font-size="10.5" font-weight="700" fill="#92400E">WARN</text>
+
+  <text x="608" y="304" font-size="11.5" font-weight="700" fill="#0F172A">Q1 Worklist Guard</text>
+  <text x="608" y="318" font-size="10.5" fill="#475569">1 pre-launch input blocked (Tab 03)</text>
+  <rect x="524" y="332" width="392" height="36" rx="7" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.9"/>
+  <rect x="532" y="339" width="64" height="22" rx="11.0" fill="#FEE2E2"/>
+  <text x="564.0" y="353.8" text-anchor="middle" font-size="10.5" font-weight="700" fill="#991B1B">BREACH</text>
+
+  <text x="608" y="348" font-size="11.5" font-weight="700" fill="#0F172A">Cross-Channel MAP</text>
+  <text x="608" y="362" font-size="10.5" fill="#475569">2 Social promo breaches (Tab 04)</text>
+  <rect x="524" y="376" width="392" height="36" rx="7" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.9"/>
+  <rect x="532" y="383" width="64" height="22" rx="11.0" fill="#CCFBF1"/>
+  <text x="564.0" y="397.8" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0F766E">MOVE</text>
+
+  <text x="608" y="392" font-size="11.5" font-weight="700" fill="#0F172A">Excess Stock Pool</text>
+  <text x="608" y="406" font-size="10.5" fill="#475569">700 units · $5,680 cost (Tab 05)</text>
+  <rect x="524" y="420" width="392" height="36" rx="7" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.9"/>
+  <rect x="532" y="427" width="64" height="22" rx="11.0" fill="#DCFCE7"/>
+  <text x="564.0" y="441.8" text-anchor="middle" font-size="10.5" font-weight="700" fill="#166534">SAVED</text>
+
+  <text x="608" y="436" font-size="11.5" font-weight="700" fill="#0F172A">3-Gate Rebuild Triage</text>
+  <text x="608" y="450" font-size="10.5" fill="#475569">$183K legacy OTB saved (Tab 06)</text>
+  <text x="28" y="502" font-size="11" fill="#64748B">Open examples/acme_activewear_2027_plan.xlsx to test live Excel formulas across all 6 tabs.</text>
+</svg>
